@@ -1,6 +1,6 @@
 # Calendar and currency check
 
-Pound/dollar: £1 = $1.3101 (Yahoo GBPUSD=X, 2026-11-23).
+Pound/dollar: £1 = $1.3090 (Yahoo GBPUSD=X, 2026-11-30).
 
 | Date | Event | Confirmed | Source |
 |---|---|---|---|

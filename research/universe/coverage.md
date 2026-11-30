@@ -1,39 +1,38 @@
 # Universe coverage
 
-Snapshot 2026-11-23 00:25 UTC from Alpaca asset list + SIP daily bars. Only instruments in this list are covered.
+Snapshot 2026-11-30 00:28 UTC from Alpaca asset list + SIP daily bars. Only instruments in this list are covered.
 
 | | Count |
 |---|---|
-| Listed by Alpaca (US equities and ETFs) | 14,425 |
-| Eligible for analysis | 3,958 |
-| of which stocks | 2,682 |
-| of which ETFs | 1,276 |
-| of which commodity ETFs | 68 |
+| Listed by Alpaca (US equities and ETFs) | 14,439 |
+| Eligible for analysis | 3,981 |
+| of which stocks | 2,691 |
+| of which ETFs | 1,290 |
+| of which commodity ETFs | 67 |
 
 ## Why instruments were excluded
 
 | Reason | Count |
 |---|---|
-| trades N a day (needs N) | 5,616 |
-| price $N.N below $N | 2,368 |
-| not tradable at Alpaca | 916 |
-| leveraged or inverse ETF (decays over time) | 868 |
-| only N days of history | 370 |
+| trades N a day (needs N) | 5,662 |
+| price $N.N below $N | 2,303 |
+| not tradable at Alpaca | 919 |
+| leveraged or inverse ETF (decays over time) | 881 |
+| only N days of history | 364 |
 | exchange OTC (OTC or other) | 308 |
-| exchange TXSE (OTC or other) | 13 |
+| exchange TXSE (OTC or other) | 14 |
 | no trade for N business days | 6 |
-| no price data | 2 |
+| no price data | 1 |
 
 ## Changes since the last snapshot
 
-New: 61 · removed: 42 · likely ticker changes: 5
+New: 44 · removed: 30 · likely ticker changes: 4
 
-- ACH -> ACCH
-- EVFM -> EVFMD
-- GWHT -> GWHTQ
-- MERC -> MERCQ
-- PLCE -> PLCEQ
+- AMZE -> AMZED
+- BIP.PRA -> BIPF.PRA
+- BIP.PRB -> BIPF.PRB
+- LIPO -> LIPOQ
 
 Rules: price at least $5; average daily trading at least $5M over 20 days; a trade within 5 business days; at least 60 days of history; no leveraged or inverse ETFs; listed on a main exchange.
 
-Built in 106s; 13,186 symbols returned bars.
+Built in 68s; 13,197 symbols returned bars.

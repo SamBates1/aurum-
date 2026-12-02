@@ -1,6 +1,6 @@
 # Scanner results
 
-Close of 2026-11-30. Alpaca SIP daily prices, 3,190 instruments analysed. What the rules rank highest, not advice; nothing places an order.
+Close of 2026-12-01. Alpaca SIP daily prices, 3,190 instruments analysed. What the rules rank highest, not advice; nothing places an order.
 
 ## Long-Term scanner (months to years)
 
@@ -22,18 +22,18 @@ Close of 2026-11-30. Alpaca SIP daily prices, 3,190 instruments analysed. What t
 | 1 | BWET | 100 | 100% |
 | 2 | MRNA | 100 | 100% |
 | 3 | SLS | 99 | 99% |
-| 4 | SNDK | 99 | 99% |
-| 5 | AXTI | 99 | 99% |
-| 6 | TWST | 98 | 98% |
-| 7 | AGL | 98 | 98% |
-| 8 | ERAS | 98 | 98% |
-| 9 | MXL | 97 | 97% |
+| 4 | AGL | 99 | 99% |
+| 5 | SNDK | 99 | 99% |
+| 6 | AXTI | 98 | 98% |
+| 7 | CDNA | 98 | 98% |
+| 8 | TWST | 98 | 98% |
+| 9 | ERAS | 97 | 97% |
 | 10 | ATEX | 97 | 97% |
-| 11 | KOD | 97 | 97% |
-| 12 | TXG | 96 | 96% |
-| 13 | MU | 96 | 96% |
-| 14 | PLSE | 96 | 96% |
-| 15 | CDNA | 95 | 95% |
+| 11 | MXL | 97 | 97% |
+| 12 | KOD | 96 | 96% |
+| 13 | PLSE | 96 | 96% |
+| 14 | MU | 96 | 96% |
+| 15 | TXG | 95 | 95% |
 
 ## Swing scanner (1 to 8 weeks)
 
@@ -43,29 +43,29 @@ Close of 2026-11-30. Alpaca SIP daily prices, 3,190 instruments analysed. What t
 | 2. filter: kind | 3,914 | kinds: stock, etf |
 | 2. filter: price | 3,627 | price at least $10 |
 | 2. filter: volume | 2,540 | at least $20M traded a day |
-| 2. filter: volatility band | 2,023 | daily range 1% to 6% |
-| 3. analyse | 2,001 | 200+ days of history, signals computed |
-| 4. rank | 2,001 | equal weights (untested) |
-| 5. risk check | 89 | 11 dropped: earnings within 8 weeks |
+| 2. filter: volatility band | 2,047 | daily range 1% to 6% |
+| 3. analyse | 2,025 | 200+ days of history, signals computed |
+| 4. rank | 2,025 | equal weights (untested) |
+| 5. risk check | 93 | 7 dropped: earnings within 8 weeks |
 
 **Live test (owner decision D-045):** ranked by trend_strength alone. This signal did NOT pass its test (EXP-051a); it is being tried with paper money to learn, not because it is proven.
 
 | # | Symbol | Score | trend_strength |
 |---|---|---|---|
 | 1 | XERS | 100 | 100% |
-| 2 | SGRY | 100 | 100% |
-| 3 | GDYN | 100 | 100% |
-| 4 | GMAB | 99 | 99% |
-| 5 | VIA | 99 | 99% |
-| 6 | VRDN | 99 | 99% |
-| 7 | UPBD | 98 | 98% |
+| 2 | SG | 100 | 100% |
+| 3 | SGRY | 100 | 100% |
+| 4 | GDYN | 99 | 99% |
+| 5 | GMAB | 99 | 99% |
+| 6 | VIA | 99 | 99% |
+| 7 | VRDN | 98 | 98% |
 | 8 | REPL | 98 | 98% |
 | 9 | CDNA | 98 | 98% |
-| 10 | KSS | 98 | 98% |
-| 11 | IBTA | 97 | 97% |
-| 12 | VFC | 97 | 97% |
-| 13 | VCEL | 97 | 97% |
-| 14 | ARDT | 97 | 97% |
+| 10 | VFC | 98 | 98% |
+| 11 | HLF | 97 | 97% |
+| 12 | UPBD | 97 | 97% |
+| 13 | IBTA | 97 | 97% |
+| 14 | KSS | 97 | 97% |
 | 15 | ARHS | 96 | 96% |
 
 ## Cross-Asset scanner (months)
@@ -84,20 +84,20 @@ Close of 2026-11-30. Alpaca SIP daily prices, 3,190 instruments analysed. What t
 
 | # | Symbol | Score | trend | momentum | low_volatility |
 |---|---|---|---|---|---|
-| 1 | HDV | 86 | 96% | 90% | 72% |
-| 2 | FELV | 85 | 94% | 90% | 71% |
-| 3 | SCHD | 85 | 96% | 92% | 67% |
-| 4 | IWX | 84 | 94% | 90% | 69% |
-| 5 | TVAL | 84 | 92% | 90% | 71% |
-| 6 | IWD | 84 | 94% | 89% | 70% |
-| 7 | VONV | 84 | 94% | 89% | 69% |
-| 8 | DIVB | 84 | 98% | 94% | 60% |
-| 9 | IUS | 83 | 93% | 88% | 69% |
-| 10 | DFLV | 83 | 89% | 89% | 71% |
-| 11 | QVAL | 83 | 97% | 92% | 60% |
-| 12 | LVHI | 83 | 90% | 84% | 74% |
-| 13 | IFLO | 82 | 92% | 92% | 63% |
-| 14 | FDL | 82 | 93% | 88% | 66% |
-| 15 | FNDX | 82 | 89% | 86% | 71% |
+| 1 | HDV | 87 | 96% | 92% | 72% |
+| 2 | SCHD | 85 | 96% | 94% | 67% |
+| 3 | FELV | 85 | 94% | 91% | 71% |
+| 4 | IWX | 85 | 94% | 91% | 69% |
+| 5 | IWD | 85 | 94% | 90% | 70% |
+| 6 | TVAL | 84 | 91% | 90% | 72% |
+| 7 | VONV | 84 | 94% | 90% | 70% |
+| 8 | LVHI | 84 | 91% | 88% | 74% |
+| 9 | DIVB | 84 | 98% | 95% | 60% |
+| 10 | DFLV | 84 | 90% | 90% | 71% |
+| 11 | IUS | 84 | 93% | 89% | 69% |
+| 12 | QVAL | 84 | 97% | 94% | 60% |
+| 13 | IFLO | 83 | 93% | 93% | 63% |
+| 14 | FDL | 83 | 91% | 91% | 66% |
+| 15 | FNDX | 82 | 89% | 87% | 71% |
 
-Run time 141s.
+Run time 131s.

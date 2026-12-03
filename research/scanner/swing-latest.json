@@ -1,6 +1,6 @@
 {
  "scanner": "swing",
- "asof": "2026-12-01 00:00:00",
+ "asof": "2026-12-03 00:00:00",
  "stages": [
   [
    "1. validate",
@@ -24,23 +24,23 @@
   ],
   [
    "2. filter: volatility band",
-   2047,
+   2056,
    "daily range 1% to 6%"
   ],
   [
    "3. analyse",
-   2025,
+   2032,
    "200+ days of history, signals computed"
   ],
   [
    "4. rank",
-   2025,
+   2032,
    "equal weights (untested)"
   ],
   [
    "5. risk check",
-   93,
-   "7 dropped: earnings within 8 weeks"
+   92,
+   "8 dropped: earnings within 8 weeks"
   ]
  ],
  "weights": {

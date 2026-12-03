@@ -1,0 +1,99 @@
+{
+ "asof": "2026-12-03",
+ "created": "2026-12-03 21:57:23+00:00",
+ "notes": [
+  "long-term: value $48,111, cash $37,457, 12 positions, 0 proposals (live-test)",
+  "swing: value $49,375, cash $27,218, 6 positions, 2 proposals (live-test)",
+  "Reconciliation differences: SNDK: Aurum's pots hold 1.2669, Alpaca shows 10.1352"
+ ],
+ "mode": "manual",
+ "proposals": [
+  {
+   "pot": "swing",
+   "symbol": "SGRY",
+   "side": "buy",
+   "qty": 186.0,
+   "type": "limit",
+   "limit_price": 26.54,
+   "take_profit": 27.89,
+   "stop_loss": 25.73,
+   "reason": "BUY (live-test): Score 100/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 25.73,
+    "targets": [
+     [
+      "resistance",
+      27.07,
+      0.8611111111111138
+     ],
+     [
+      "2R",
+      27.89,
+      2.0
+     ],
+     [
+      "3R",
+      28.61,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     26.36,
+     26.54
+    ],
+    "tranches": [],
+    "max_loss_usd": 134.4,
+    "reasons": {
+     "stop": "two daily ranges ($0.72) below the entry: the setup has failed there",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 10% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "reference_price": 26.45
+   },
+   "status": "proposed"
+  },
+  {
+   "pot": "swing",
+   "symbol": "REPL",
+   "side": "buy",
+   "qty": 140.0,
+   "type": "limit",
+   "limit_price": 26.02,
+   "take_profit": 30.98,
+   "stop_loss": 23.05,
+   "reason": "BUY (live-test): Score 98/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 23.05,
+    "targets": [
+     [
+      "2R",
+      30.98,
+      2.0
+     ],
+     [
+      "3R",
+      33.62,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     25.36,
+     26.02
+    ],
+    "tranches": [],
+    "max_loss_usd": 370.31,
+    "reasons": {
+     "stop": "two daily ranges ($2.64) below the entry: the setup has failed there",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "risk budget: 0.75% of the pot ($370) lost if the stop is hit",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "reference_price": 25.69
+   },
+   "status": "proposed"
+  }
+ ]
+}

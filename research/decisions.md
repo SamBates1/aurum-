@@ -337,3 +337,18 @@ survivors only), which does not support the swing rules beating the market. EXP-
 holdings (plan level, or fixed 20%) failed its test; the pot's worst fall was about −61% with or without one, because
 the twelve momentum stocks fall together. No loss limit is adopted. The Alpaca account continues as a plumbing test
 (D-048); nothing new is planned until the paper accounts have several months of results.
+
+**D-050 — Automatic approval of Alpaca paper orders; stock splits in the pot ledgers** (2026-12-04)
+Owner decision: the evening run decides and sends the paper account's buys and sells itself (`paper_orders.mode:
+auto`); the owner no longer approves each order. The manual-approval condition in D-048 was met (fixes live since
+12 Nov, more than two weeks without an order-handling fault). Every order still passes every broker check (pause,
+price age, order and position size, buying power, no shorting, no duplicates), and auto mode adds its own review
+(`experiment.auto_review`): no order for a symbol whose share count disagrees with Alpaca's; no new buys while the
+account is below 85% of its $100,000 start (sales continue); at most 4 new buys a night; a buy's limit no more than
+3% above its close, its stop below and target above the entry. Orders prepared from an old close are refused by the
+price-age check if the run happens while the market is open. Every decision and reason is saved with the proposals
+and in the committed order log. Setting `mode: manual` restores the Approve button. Same day: SNDK's 8-for-1 split
+showed that pots were rebuilt from orders only, so a split left Aurum with 1/8 of the shares Alpaca held and plans in
+pre-split prices (its staged "pullback to $1,052" buy would have triggered at once). Splits are now read from
+Alpaca's corporate-actions data and applied to the pots, the saved stops, targets and staged buys, once each.
+

@@ -305,6 +305,9 @@ def update_state(
             src = dict(src or {})
             src.pop("sent", None)
             st[sym] = {"opened": pos.get("opened") or day, "tranches_left": [], **src}
+            done = sorted(set(src.get("splits") or []) | set(pos.get("splits") or []))
+            if done:  # levels here are already in post-split prices (adjusted pending plan or converted order levels)
+                st[sym]["splits"] = done
         for sym in list(st):
             if sym not in led["positions"]:
                 del st[sym]
@@ -349,9 +352,9 @@ def write_orders_log(orders: list[dict], folder: Path | None = None) -> Path:
     return path
 
 
-def levels_from_orders(orders: list[dict]) -> dict[str, dict]:
+def levels_from_orders(orders: list[dict], splits: list[dict] | None = None) -> dict[str, dict]:
     """{symbol: {stop, target}} for swing positions, from the newest Alpaca order that carried both: a bracket buy's
-    legs, or a re-attached stop/target pair."""
+    legs, or a re-attached stop/target pair. Levels set before a split are converted to post-split prices."""
     out: dict[str, tuple[str, dict]] = {}
     for o in orders:
         if BR.pot_of(o.get("client_order_id")) != "swing":
@@ -361,7 +364,37 @@ def levels_from_orders(orders: list[dict]) -> dict[str, dict]:
         when = str(o.get("submitted_at") or "")
         if stop and (o["symbol"] not in out or when > out[o["symbol"]][0]):
             out[o["symbol"]] = (when, {"stop": stop, "target": target})
+    for sym, (when, lv) in out.items():
+        for s in splits or []:
+            if s["symbol"] == sym and when[:10] < s["ex_date"]:
+                r = float(s["ratio"])
+                lv["stop"] = round(lv["stop"] / r, 4)
+                lv["target"] = round(lv["target"] / r, 4) if lv.get("target") else lv.get("target")
     return {k: v[1] for k, v in out.items()}
+
+
+def adjust_plans_for_splits(state: dict, splits: list[dict]) -> list[str]:
+    """Convert saved plans (stop, targets) to post-split prices, once per split. A plan made before the ex-date is in
+    old prices: an 8-for-1 split divides its stop and targets by 8. Each plan records the splits already applied, so
+    running this every evening is safe. Returns a note per adjustment."""
+    notes = []
+    books = [state.get(p, {}) for p in ("long-term", "swing")] + list((state.get("_pending") or {}).values())
+    for book in books:
+        for sym, plan in book.items():
+            made = str(plan.get("opened") or plan.get("sent") or "")[:10]
+            for s in splits:
+                if s["symbol"] != sym or s["ex_date"] in plan.get("splits", []) or not made or made >= s["ex_date"]:
+                    continue
+                r = float(s["ratio"])
+                if plan.get("stop") is not None:
+                    plan["stop"] = round(float(plan["stop"]) / r, 4)
+                plan["targets"] = [[t[0], round(float(t[1]) / r, 4), *t[2:]] for t in plan.get("targets") or []]
+                for key in ("tranches_left", "tranches"):  # staged buys [when, price, shares]: price ÷ r, shares × r
+                    if plan.get(key):
+                        plan[key] = [[t[0], round(float(t[1]) / r, 4), round(float(t[2]) * r, 6)] for t in plan[key]]
+                plan.setdefault("splits", []).append(s["ex_date"])
+                notes.append(f"{sym}: {r:g}-for-1 split on {s['ex_date']}; saved stop and targets converted")
+    return notes
 
 
 def approve(p: dict, asof: str, broker, latest_trade=None, market_open: bool | None = None) -> str:
@@ -393,6 +426,40 @@ def approve(p: dict, asof: str, broker, latest_trade=None, market_open: bool | N
         return f"failed: {e}"
     except Exception as e:
         return f"failed: {type(e).__name__}: {str(e)[:200]}"
+
+
+AUTO_DEFAULTS = {"max_new_buys_per_day": 4, "pause_buys_below": 0.85, "max_limit_above_close": 0.03}
+
+
+def auto_review(
+    p: Proposal, *, mismatched: set[str], equity: float, start_cash: float, buys_sent: int, cfg: dict = CFG
+) -> str | None:
+    """Auto mode's own review before an order goes to the broker's checks (D-050). Returns why the order is held back,
+    or None to send it. Sells that protect or close a position are only held back when Aurum's share count for that
+    symbol disagrees with Alpaca's (a sale of the wrong amount is worse than a day's wait). Buys also need:
+      - the account above `pause_buys_below` of its starting money (a brake: no new risk after a 15% fall);
+      - no more than `max_new_buys_per_day` new buys a night (entries spread over days, not all at one price);
+      - a plan whose prices make sense (limit near the close, stop below it, target above it)."""
+    a = AUTO_DEFAULTS | ((cfg.get("paper_orders") or {}).get("auto") or {})
+    if p.symbol in mismatched:
+        return f"held back: Aurum's share count for {p.symbol} disagrees with Alpaca's (see reconciliation)"
+    if p.side != "buy":
+        return None
+    if not equity or equity < a["pause_buys_below"] * start_cash:
+        return (
+            f"held back: account ${equity:,.0f} is below {a['pause_buys_below']:.0%} of its ${start_cash:,.0f} start; "
+            "no new buys until it recovers (sales still go)"
+        )
+    if buys_sent >= a["max_new_buys_per_day"]:
+        return f"held back: {a['max_new_buys_per_day']} new buys already sent tonight"
+    ref = float((p.plan or {}).get("reference_price") or 0)
+    if p.limit_price and ref and p.limit_price > ref * (1 + a["max_limit_above_close"]):
+        return f"held back: limit ${p.limit_price} is more than {a['max_limit_above_close']:.0%} above the close ${ref}"
+    if p.stop_loss and p.limit_price and p.stop_loss >= p.limit_price:
+        return "held back: the stop is not below the entry price"
+    if p.take_profit and p.limit_price and p.take_profit <= p.limit_price:
+        return "held back: the target is not above the entry price"
+    return None
 
 
 def settings(cfg: dict = CFG) -> dict:

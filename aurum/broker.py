@@ -467,15 +467,31 @@ def protection_levels(o: dict) -> tuple[float | None, float | None]:
     return target, stop
 
 
-def ledgers_from_orders(orders: list[dict], start_cash: dict[str, float]) -> dict[str, dict]:
-    """Rebuild each pot from the broker's FILLED quantities and prices (partial fills count for what filled)."""
+def ledgers_from_orders(
+    orders: list[dict], start_cash: dict[str, float], splits: list[dict] | None = None
+) -> dict[str, dict]:
+    """Rebuild each pot from the broker's FILLED quantities and prices (partial fills count for what filled).
+
+    `splits` ([{symbol, ex_date, ratio}], from AlpacaProvider.splits): a split is not an order, so without it a pot
+    keeps the pre-split share count while Alpaca shows the new one (SNDK 8-for-1, Dec 2026). Each split multiplies the
+    shares held at the start of its ex-date; the cost (money paid) is unchanged."""
     pots = {p: {"cash": float(c), "positions": {}, "fills": 0, "realised": 0.0} for p, c in start_cash.items()}
     flat = []
     for o in orders:  # bracket orders: the stop and target legs belong to the parent's pot
         flat.append(o)
         for leg in o.get("legs") or []:
             flat.append(dict(leg, client_order_id=o.get("client_order_id")))
-    for o in sorted(flat, key=lambda x: x.get("filled_at") or x.get("submitted_at") or ""):
+    events = [(x.get("filled_at") or x.get("submitted_at") or "", 1, x) for x in flat]
+    events += [(f"{s['ex_date']}T00:00:00", 0, {"_split": s}) for s in splits or []]  # before that day's fills
+    for _, _, o in sorted(events, key=lambda e: (e[0], e[1])):
+        if "_split" in o:
+            s = o["_split"]
+            for led in pots.values():
+                pos = led["positions"].get(s["symbol"])
+                if pos:
+                    pos["qty"] = round(pos["qty"] * float(s["ratio"]), 9)
+                    pos.setdefault("splits", []).append(s["ex_date"])
+            continue
         pot = pot_of(o.get("client_order_id"))
         q = float(o.get("filled_qty") or 0)
         if pot not in pots or q <= 0:
@@ -496,7 +512,7 @@ def ledgers_from_orders(orders: list[dict], start_cash: dict[str, float]) -> dic
             pos["cost"] -= q * avg
             led["cash"] += q * px
         led["fills"] += 1
-        if abs(pos["qty"]) < 1e-9:
+        if abs(pos["qty"]) < 1e-6:
             del led["positions"][o["symbol"]]
     return pots
 

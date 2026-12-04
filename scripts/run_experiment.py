@@ -50,7 +50,20 @@ def daily_frames(symbols: list[str]) -> dict[str, pd.DataFrame]:
     return out
 
 
-def main(broker: BR.PaperBroker | None = None, frames=None) -> dict:
+def fetch_splits(orders: list[dict]) -> tuple[list[dict], str | None]:
+    """Stock splits for every symbol Aurum has traded, since its first order. Never stops the run: on failure the pots
+    are built without splits and the note says so (auto mode then holds back any symbol whose counts disagree)."""
+    syms = sorted({o.get("symbol") for o in orders if BR.pot_of(o.get("client_order_id")) and o.get("symbol")})
+    times = [o.get("submitted_at") for o in orders if o.get("submitted_at")]
+    if not syms or not times:
+        return [], None
+    try:
+        return get_provider().splits(syms, start=min(times)), None
+    except Exception as e:
+        return [], f"Stock splits could not be read from Alpaca ({type(e).__name__}); pots built without them"
+
+
+def main(broker: BR.PaperBroker | None = None, frames=None, splits: list[dict] | None = None) -> dict:
     if broker is None and not alpaca_keys():
         print("No Alpaca keys: experiment not run")
         return {}
@@ -83,8 +96,11 @@ def main(broker: BR.PaperBroker | None = None, frames=None) -> dict:
         pot = BR.pot_of(o.get("client_order_id"))
         if pot in open_buys and o.get("side") == "buy" and o.get("id") not in cancelled:
             open_buys[pot].add(o.get("symbol"))
-    known_levels = EX.levels_from_orders(orders)
-    pots = BR.ledgers_from_orders(orders, cfg.get("pots", {"long-term": 50_000, "swing": 50_000}))
+    split_note = None
+    if splits is None:
+        splits, split_note = fetch_splits(orders)
+    known_levels = EX.levels_from_orders(orders, splits)
+    pots = BR.ledgers_from_orders(orders, cfg.get("pots", {"long-term": 50_000, "swing": 50_000}), splits)
     positions = b.positions()
     prices = {p["symbol"]: float(p.get("current_price") or 0) for p in positions}
     diff = BR.reconcile(pots, positions)
@@ -99,7 +115,9 @@ def main(broker: BR.PaperBroker | None = None, frames=None) -> dict:
         .client_id()
         in sent_ids
     ]
-    state = EX.update_state(EX.load_state(), pots, done, today, known_levels)
+    state = EX.load_state()
+    split_notes = EX.adjust_plans_for_splits(state, splits)  # before new plans are added (those are already converted)
+    state = EX.update_state(state, pots, done, today, known_levels)
     ranks = rankings()
     held_all = {s for led in pots.values() for s in led["positions"]}
     cands = set(held_all) | {"SPY"}
@@ -151,11 +169,25 @@ def main(broker: BR.PaperBroker | None = None, frames=None) -> dict:
             f"{len(led['positions'])} positions, {len(ps)} proposals ({status})"
         )
     asof = str((max(d.index[-1] for d in daily.values() if len(d))).date()) if daily else str(today.date())
+    notes += split_notes + ([split_note] if split_note else [])
     if diff:
         notes.append("Reconciliation differences: " + "; ".join(diff))
     st = BR.settings()
     if st["enabled"] and st["mode"] == "auto":
+        try:
+            equity = float(b.account().get("equity") or 0)
+        except Exception:
+            equity = 0.0  # unknown: auto_review then holds back every buy
+        mismatched = {d.split(":")[0] for d in diff}
+        buys_sent = 0
         for p in proposals:
+            held_back = EX.auto_review(
+                p, mismatched=mismatched, equity=equity, start_cash=float(cfg.get("start_cash_usd") or 100_000),
+                buys_sent=buys_sent,
+            )  # fmt: skip
+            if held_back:
+                p.status = held_back
+                continue
             ref = p.plan.get("reference_price")
             if not ref:  # never check an order against a made-up price (audit G2)
                 p.status = "blocked: no reference price to check the order against"
@@ -168,6 +200,7 @@ def main(broker: BR.PaperBroker | None = None, frames=None) -> dict:
                     approved=True,
                 )
                 p.status = "submitted"
+                buys_sent += p.side == "buy"
             except BR.BrokerError as e:
                 p.status = f"blocked: {e}"
     EX.save(proposals, asof, notes)

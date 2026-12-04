@@ -118,10 +118,15 @@ offline: false                  # true = clearly-labelled synthetic data, no int
 
 paper_orders:                   # Alpaca PAPER account only (aurum/broker.py). Switched on by the owner 2026-10-30 (D-046)
   enabled: true
-  mode: manual                  # every order needs the owner's approval; "auto" only if the owner enables it later
+  mode: auto                    # owner decision D-050 (4 Dec 2026): the evening run decides and sends orders itself.
+                                # "manual" puts every order back behind the Approve button on the Portfolio page
   max_order_usd: 10000
   max_position_pct: 0.25
   max_data_age_minutes: 30
+  auto:                         # auto mode's own review on top of the broker checks (experiment.auto_review)
+    max_new_buys_per_day: 4     # spread entries over several days
+    pause_buys_below: 0.85      # no new buys while the account is below 85% of its $100,000 start; sales still go
+    max_limit_above_close: 0.03 # a buy's limit may not be more than 3% above the close it was planned from
 
 experiment:                     # two $50,000 pots on the Alpaca paper account (D-042), running since 2 Nov 2026
   # Purpose (D-048, 11 Nov 2026): a test of order handling and a labelled live test of two failed signals. No money

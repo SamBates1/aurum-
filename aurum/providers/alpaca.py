@@ -183,6 +183,37 @@ class AlpacaProvider(Provider):
         t = d.get("trade") or {}
         return {"price": float(t.get("p", "nan")), "time": t.get("t"), "feed": "IEX"}
 
+    def splits(self, symbols: list[str], start, end=None) -> list[dict]:
+        """Forward and reverse stock splits from Alpaca's corporate-actions data:
+        [{symbol, ex_date "YYYY-MM-DD", ratio}], ratio = new shares per old share (8.0 for 8-for-1, 0.1 for 1-for-10).
+        Only splits up to `end` (default today) are returned: those are the ones Alpaca has already applied."""
+        out: list[dict] = []
+        end = str(pd.Timestamp(end or pd.Timestamp.now(tz="America/New_York")).date())
+        for i in range(0, len(symbols), 100):
+            token = None
+            while True:
+                d = _get(
+                    f"{DATA}/v1/corporate-actions",
+                    {
+                        "symbols": ",".join(symbols[i : i + 100]),
+                        "types": "forward_split,reverse_split",
+                        "start": str(pd.Timestamp(start).date()),
+                        "end": end,
+                        "limit": 1000,
+                        "page_token": token,
+                    },
+                )
+                ca = d.get("corporate_actions") or {}
+                for kind in ("forward_splits", "reverse_splits"):
+                    for s in ca.get(kind) or []:
+                        old, new = float(s.get("old_rate") or 0), float(s.get("new_rate") or 0)
+                        if old > 0 and new > 0 and s.get("ex_date") and s.get("symbol"):
+                            out.append({"symbol": s["symbol"], "ex_date": str(s["ex_date"])[:10], "ratio": new / old})
+                token = d.get("next_page_token")
+                if not token:
+                    break
+        return sorted(out, key=lambda s: (s["ex_date"], s["symbol"]))
+
     def news(self, symbols, limit=20) -> list[dict]:
         d = _get(f"{DATA}/v1beta1/news", {"symbols": ",".join(symbols), "limit": limit, "sort": "desc"})
         return [

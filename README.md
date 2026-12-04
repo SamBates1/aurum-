@@ -32,7 +32,7 @@ documents and the corrections are recorded beside the original experiment write-
 | Control | What it does |
 |---|---|
 | Pre-trade checks | Block an order on stale or missing data, implausible prices, duplicates, or above position and order-size limits. Each system has its own checks: the limits in `config.yaml` `risk:` and `live:` guard the 70/30 accounts, `paper_orders:` guards Alpaca orders |
-| Human approval | Every Alpaca paper order must be approved by the owner; nothing is sent automatically |
+| Automatic approval | Since 4 Dec 2026 (D-050) the evening run decides and sends Alpaca paper orders itself, after every pre-trade check and its own review (no new buys after a 15% fall, at most 4 a night, no order for a symbol whose records disagree with Alpaca's). `paper_orders.mode: manual` brings back approval per order |
 | Emergency stop | Blocks new orders at Alpaca itself and cancels unfilled buys. The stop orders protecting held positions are kept |
 | Protected exits | A position's stop and target are cancelled only after its sale has passed every check, and are put back if the sale fails |
 | Records | Alpaca's own order history is the lasting record; it is copied to `research/orders/orders-log.csv` every evening. The 70/30 ledgers and the hash-chained recommendation log are committed nightly |

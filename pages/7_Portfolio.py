@@ -52,7 +52,15 @@ def load_manual() -> pd.DataFrame:
 
 
 st.title("💼 Portfolio")
-st.markdown("**PAPER TRADING** · simulated money only. Orders are sent only when you press Approve.")
+st.markdown(
+    "**PAPER TRADING** · simulated money only. "
+    + (
+        "**Automatic approval is ON** (D-050): the evening run sends the orders itself after every check; "
+        "anything still listed below as waiting can also be approved by hand."
+        if BR.settings().get("mode") == "auto"
+        else "Orders are sent only when you press Approve."
+    )
+)
 today_box = st.container(border=True)  # filled at the end of the approvals section, once "waiting" is known
 po = BR.settings()
 if not po["enabled"]:

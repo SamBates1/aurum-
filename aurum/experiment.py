@@ -199,6 +199,8 @@ def propose(
     control_slots = int(round(max(open_slots, 0) * float(learn.get("control_share", 0)))) if learn else 0
     open_slots -= control_slots
     cash = pot_cash
+    # the comparison group's share of the free cash is set aside first, or the signal picks would use it all
+    reserve = pot_cash * float(learn.get("control_share", 0)) if control_slots else 0.0
     entries: list[Proposal] = []
     for s in ranks if learn else ranks[: lim["candidates"]]:
         if s in waiting:
@@ -249,7 +251,7 @@ def propose(
         whole = pot == "swing" or s not in (fractionable or set())
         qty = float(int(qty)) if whole else round(qty, 4)
         cost = qty * plan.price
-        if qty <= 0 or cost > cash:
+        if qty <= 0 or cost > cash - reserve:
             continue
         p = _entry(pot, s, qty, plan, f"{a.verdict} ({status}): {a.why}")
         if learn:

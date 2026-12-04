@@ -175,6 +175,12 @@ def test_learning_setup_makes_many_small_trades_with_a_comparison_group(monkeypa
     first20 = ps[:20]  # a nightly cap of 20 keeps both groups in proportion
     assert any(p.plan["features"]["group"] == "control" for p in first20)
     assert all(p.plan["features"]["score"] is not None for p in sig)
+    # little free cash (old positions still held): the comparison group still gets its share
+    few = EX.propose(
+        "swing", 50_000, 4_000, {}, _ranking(syms), "live-test", daily, 1.3, {}, TODAY, control_pool=ctl
+    )  # fmt: skip
+    assert any(p.plan["features"]["group"] == "control" for p in few)
+    assert sum(p.qty * p.limit_price for p in few) <= 4_000
 
 
 def _o(cid, sym, side, qty, px, at, typ="limit", limit=None, legs=None):

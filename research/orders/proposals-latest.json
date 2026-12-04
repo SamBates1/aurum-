@@ -1,9 +1,9 @@
 {
  "asof": "2026-12-03",
- "created": "2026-12-03 21:57:23+00:00",
+ "created": "2026-12-04 11:22:58+00:00",
  "notes": [
-  "long-term: value $48,111, cash $37,457, 12 positions, 0 proposals (live-test)",
-  "swing: value $49,375, cash $27,218, 6 positions, 2 proposals (live-test)",
+  "long-term: value $47,763, cash $37,457, 12 positions, 0 proposals (live-test)",
+  "swing: value $49,333, cash $27,218, 6 positions, 2 proposals (live-test)",
   "Reconciliation differences: SNDK: Aurum's pots hold 1.2669, Alpaca shows 10.1352"
  ],
  "mode": "manual",
@@ -42,7 +42,7 @@
      26.54
     ],
     "tranches": [],
-    "max_loss_usd": 134.4,
+    "max_loss_usd": 134.29,
     "reasons": {
      "stop": "two daily ranges ($0.72) below the entry: the setup has failed there",
      "entry": "the next open, if it is within a quarter of a daily range of the last close",
@@ -58,7 +58,7 @@
    "pot": "swing",
    "symbol": "REPL",
    "side": "buy",
-   "qty": 140.0,
+   "qty": 139.0,
    "type": "limit",
    "limit_price": 26.02,
    "take_profit": 30.98,
@@ -83,7 +83,7 @@
      26.02
     ],
     "tranches": [],
-    "max_loss_usd": 370.31,
+    "max_loss_usd": 370.0,
     "reasons": {
      "stop": "two daily ranges ($2.64) below the entry: the setup has failed there",
      "entry": "the next open, if it is within a quarter of a daily range of the last close",

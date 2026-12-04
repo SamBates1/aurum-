@@ -16,10 +16,12 @@ sys.path.insert(0, str(ROOT))
 
 import json  # noqa: E402
 
+import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
 from aurum import assessment as AS  # noqa: E402
 from aurum import broker as BR  # noqa: E402
+from aurum import events as EV  # noqa: E402
 from aurum import experiment as EX  # noqa: E402
 from aurum import fx  # noqa: E402
 from aurum import scanner as SC  # noqa: E402
@@ -47,6 +49,29 @@ def daily_frames(symbols: list[str]) -> dict[str, pd.DataFrame]:
         if len(d) and d.index[-1].date() >= now.date() and now.hour < 16:
             d = d.iloc[:-1]  # completed days only
         out[s] = d
+    return out
+
+
+def control_pool(today: pd.Timestamp, exclude: set[str], n: int = 80) -> list[str]:
+    """The comparison group's candidates (D-051): a random draw, fixed by the date so a re-run gives the same draw,
+    from the swing scanner's eligible pool (liquidity, price, daily range 1-6%), with the same exclusion as the ranked
+    list: no earnings in the next 8 weeks. Never stops the run: an empty list just means no comparison trades today."""
+    f = SC.FOLDER / "swing-pool.csv"
+    if not f.is_file():
+        return []
+    syms = [s for s in pd.read_csv(f)["symbol"].astype(str) if s not in exclude]
+    rng = np.random.default_rng(int(today.strftime("%Y%m%d")))
+    out = []
+    for s in rng.permutation(syms):
+        if len(out) >= n:
+            break
+        try:
+            ev = EV.company_events(s)
+        except Exception:
+            continue  # unknown earnings date: treated like the ranked list, which drops what it cannot check
+        soon = [e for e in ev if today <= pd.Timestamp(e.date) <= today + pd.Timedelta(days=56)]
+        if not soon:
+            out.append(str(s))
     return out
 
 
@@ -123,8 +148,9 @@ def main(broker: BR.PaperBroker | None = None, frames=None, splits: list[dict] |
     cands = set(held_all) | {"SPY"}
     for pot, (t, _) in ranks.items():
         if t is not None:
-            cands |= set(t.index[: EX.LIMITS[pot]["candidates"]])
-    daily = frames if frames is not None else daily_frames(sorted(cands))
+            cands |= set(t.index if EX.learning(pot) else t.index[: EX.LIMITS[pot]["candidates"]])
+    pool = control_pool(today, held_all | cands) if EX.learning("swing").get("control_share") else []
+    daily = frames if frames is not None else daily_frames(sorted(cands | set(pool)))
     regime = AS.market_regime(daily["SPY"]) if "SPY" in daily else None
     try:
         rate = fx.rate()
@@ -160,6 +186,7 @@ def main(broker: BR.PaperBroker | None = None, frames=None, splits: list[dict] |
             open_buys.get(pot),
             known_levels,
             notes,
+            control_pool=pool if pot == "swing" else None,
         )
         for p in ps:
             p.plan["reference_price"] = float(last.get(p.symbol, 0) or 0)
@@ -206,6 +233,14 @@ def main(broker: BR.PaperBroker | None = None, frames=None, splits: list[dict] |
     EX.save(proposals, asof, notes)
     (EX.FOLDER / "state.json").write_text(json.dumps(state, indent=1, default=str))
     EX.write_orders_log(orders)
+    try:  # the learning record (D-051): never stops the evening run
+        from aurum import journal as J
+
+        spy = daily["SPY"]["Close"] if "SPY" in daily and len(daily["SPY"]) else None
+        j = J.write(orders, spy, asof, EX.FOLDER)
+        notes.append(f"Trade journal: {len(j)} closed swing trades of the {J.TARGET_TRADES} needed (learning.md)")
+    except Exception as e:
+        notes.append(f"Trade journal not updated ({type(e).__name__}: {e})")
     lines = [
         "# Experiment: long-term vs swing (PAPER TRADING)",
         "",

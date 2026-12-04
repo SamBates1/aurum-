@@ -124,7 +124,7 @@ paper_orders:                   # Alpaca PAPER account only (aurum/broker.py). S
   max_position_pct: 0.25
   max_data_age_minutes: 30
   auto:                         # auto mode's own review on top of the broker checks (experiment.auto_review)
-    max_new_buys_per_day: 4     # spread entries over several days
+    max_new_buys_per_day: 20    # D-051: about 120 swing positions are filled over the first week or so
     pause_buys_below: 0.85      # no new buys while the account is below 85% of its $100,000 start; sales still go
     max_limit_above_close: 0.03 # a buy's limit may not be more than 3% above the close it was planned from
 
@@ -135,6 +135,12 @@ experiment:                     # two $50,000 pots on the Alpaca paper account (
   # about 400 swing trades, so the strategy question is not reviewed before then.
   start_cash_usd: 100000
   pots: {long-term: 50000, swing: 50000}
+  learning:                     # owner decision D-051 (4 Dec 2026): about 20x more swing trades, for data, not profit
+    swing:
+      max_positions: 120        # was 8. ~13-day average hold -> about 9 trades closed a day (was ~0.4)
+      risk_per_trade: 0.001     # of the pot: $50 lost if a stop is hit (was 0.75%, $375)
+      max_position: 0.008       # of the pot: at most $400 in one stock (was 10%, $5,000); 120 x $400 = the whole pot
+      control_share: 0.2        # 1 in 5 new entries picked at random from the eligible pool: the comparison group
   live_test_signals:            # owner decision D-045: while no signal has passed (EXP-051a), rank by the two closest
     long-term: momentum         # +6.4%/yr, t 1.98 (failed). Clearly labelled LIVE TEST everywhere; remove to stop
     swing: trend_strength       # +10.6%/yr, t 1.63 (failed)

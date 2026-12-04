@@ -352,3 +352,20 @@ showed that pots were rebuilt from orders only, so a split left Aurum with 1/8 o
 pre-split prices (its staged "pullback to $1,052" buy would have triggered at once). Splits are now read from
 Alpaca's corporate-actions data and applied to the pots, the saved stops, targets and staged buys, once each.
 
+**D-051 — About 20x more swing trades, for learning; a random comparison group; a trade journal** (2026-12-04)
+Owner decision: the Alpaca account's purpose is to learn, and learning needs many more data points. After a month the
+swing pot had closed 10 trades (about 0.4 a trading day); telling a 1%-a-trade edge from luck needs about 400, which
+at that pace takes about four years. Changes (`experiment.learning.swing`): up to 120 positions (was 8), at most $400
+a stock (was $5,000) and about $50 lost at a stop (was $375), so the pot's total risk is similar but spread over 15x
+as many names; a broad entry rule (any ranked name with a breakout or strong-trend setup; pullbacks stay out, EXP-051a)
+whose old filters (score >= 80, RSI, market state) are recorded with each order instead of applied; and one new entry
+in five drawn at random, by date, from the scanner's eligible pool (same liquidity, price, daily-range and earnings
+exclusions) with the same plan, stop, target and 28-day time stop. Up to 20 new buys a night while the positions fill.
+Expected pace: about 9 closed trades a day, roughly 20x before, so ~400 trades in about two months. Every closed trade
+goes to `research/orders/trade-journal.csv`; `learning.md` answers four questions fixed now, before the data: do the
+signal's picks beat the random ones; does a higher score do better; do entries that filled below the planned zone do
+worse (bracket orders cannot skip a gap-down open, so this is measured instead); how trades end. A difference counts
+only with 30+ trades a group and |t| >= 2. A second overnight run (04:17 UTC) covers delayed or failed evening runs;
+repeats are refused as duplicates. The long-term pot is unchanged: its holdings close over months and add few data
+points. Not a profit decision: smaller positions earn and lose less per trade.
+

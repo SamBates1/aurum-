@@ -164,7 +164,9 @@ Approved plan: D-042; what was built: D-043. US stocks and ETFs first.
 | Monitoring | Position alerts, 1/5/20/60-day grading, paper-vs-backtest drift | `aurum/monitoring.py`, `research/orders/monitor.md` |
 
 The 50/50 experiment (long-term vs swing, $50,000 each of the Alpaca paper account's $100,000) has been running
-since 2 November 2026; its rules are in config `experiment:` and D-042.
+since 2 November 2026; its rules are in config `experiment:` and D-042. Since 4 December (D-051) the swing pot runs
+as a learning setup: up to 120 small positions, one entry in five picked at random as a comparison group, and every
+closed trade recorded in `research/orders/trade-journal.csv` with a running summary in `research/orders/learning.md`.
 
 ## Live Analysis (v0.9)
 

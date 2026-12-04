@@ -28,7 +28,11 @@ from aurum.providers import get_provider  # noqa: E402
 TOP_SHOWN = 50
 # rows saved per scanner. The long-term pot sells a holding ranked below 150 (experiment.LIMITS), so its saved ranking
 # must reach well past that: the whole 300-name shortlist is kept (audit F4).
-SAVED_ROWS = {"long-term": 300, "swing": TOP_SHOWN * 2, "cross-asset": TOP_SHOWN * 2}
+SAVED_ROWS = {
+    "long-term": 300,
+    "swing": 300,
+    "cross-asset": TOP_SHOWN * 2,
+}  # swing 300: D-051 needs ~10 new names a day
 
 
 def panels(symbols: list[str]) -> FL.Panels:
@@ -105,7 +109,10 @@ def run_one(name: str, snap: U.Snapshot, p: FL.Panels, atr: pd.Series, weights: 
     )
     if name == "swing":
         today = p.close.index[-1]
-        top = list(table.index[: TOP_SHOWN * 2])
+        # the eligible pool before ranking: the comparison group is drawn from it at random (D-051)
+        SC.FOLDER.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame({"symbol": list(keep)}).to_csv(SC.FOLDER / "swing-pool.csv", index=False)
+        top = list(table.index[: SAVED_ROWS["swing"]])
         ev = {
             s: [
                 e

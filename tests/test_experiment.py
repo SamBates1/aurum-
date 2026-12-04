@@ -15,6 +15,13 @@ sys.path.insert(0, str(ROOT / "scripts"))
 TODAY = pd.Timestamp("2026-10-29")
 
 
+@pytest.fixture(autouse=True)
+def _base_rules(monkeypatch):
+    """These tests check the base pot rules (8 swing slots, slot counting, exits). The D-051 learning setup changes
+    the numbers, not the logic; it has its own tests in test_splits_and_auto.py."""
+    monkeypatch.setattr(EX, "learning", lambda pot, cfg=None: {})
+
+
 def _daily(trend, seed, n=400):
     rng = np.random.default_rng(seed)
     c = 100 * np.exp(np.cumsum(rng.normal(trend, 0.01, n)))

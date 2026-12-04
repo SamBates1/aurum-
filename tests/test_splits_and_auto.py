@@ -1,5 +1,6 @@
 """Stock splits in the pot ledgers and saved plans (SNDK 8-for-1, Dec 2026) and auto mode's own review (D-050)."""
 
+import numpy as np
 import pandas as pd
 from test_broker import FakeAlpaca
 from test_experiment import _daily, _ranking
@@ -106,7 +107,7 @@ def test_auto_review_sends_a_sound_buy_and_holds_back_the_rest():
     assert "disagrees with Alpaca" in _review(_buy("SNDK"), mismatched={"SNDK"})
     assert "below 85%" in _review(_buy(), equity=84_000)
     assert "below 85%" in _review(_buy(), equity=0)  # account unreadable: no new risk
-    assert "already sent tonight" in _review(_buy(), buys_sent=4)
+    assert "already sent tonight" in _review(_buy(), buys_sent=20)
     assert "above the close" in _review(_buy(limit=104.0))
     assert "stop is not below" in _review(_buy(stop=101.0))
     assert "target is not above" in _review(_buy(target=100.0))
@@ -141,6 +142,81 @@ def test_full_evening_run_in_auto_mode_sends_orders_itself(tmp_path, monkeypatch
     statuses = [p.status for p in out["proposals"]]
     sent = [c for c in fake.calls if c == ("POST", "/v2/orders")]
     assert sent and statuses.count("submitted") == len(sent)
-    assert sum(1 for p in out["proposals"] if p.side == "buy" and p.status == "submitted") <= 4
+    assert sum(1 for p in out["proposals"] if p.side == "buy" and p.status == "submitted") <= 20
     assert all(s == "submitted" or s.startswith(("held back", "blocked")) for s in statuses)
     assert EX.load(tmp_path)["proposals"]  # every decision is saved with its reason
+
+
+# ---- D-051: many small trades, a comparison group and the trade journal ------------------------------------------
+LEARN = {"max_positions": 120, "risk_per_trade": 0.001, "max_position": 0.008, "control_share": 0.2}
+
+
+def test_learning_setup_makes_many_small_trades_with_a_comparison_group(monkeypatch):
+    from test_experiment import TODAY
+
+    monkeypatch.setattr(EX, "learning", lambda pot, cfg=None: LEARN if pot == "swing" else {})
+    syms = [f"T{i}" for i in range(60)]
+    ctl = [f"C{i}" for i in range(30)]
+    daily = {s: _daily(0.003, 10 + i) for i, s in enumerate(syms)} | {
+        s: _daily(0.0, 200 + i) for i, s in enumerate(ctl)
+    }
+    ps = EX.propose(
+        "swing", 50_000, 50_000, {}, _ranking(syms), "live-test", daily, 1.3, {}, TODAY, control_pool=ctl
+    )  # fmt: skip
+    sig = [p for p in ps if p.plan["features"]["group"] == "signal"]
+    com = [p for p in ps if p.plan["features"]["group"] == "control"]
+    assert len(sig) > 8 and com, "far more than the old 8 positions, and some comparison trades"
+    assert all(p.symbol.startswith("C") and "COMPARISON" in p.reason for p in com)
+    for p in ps:  # small: at most $400 a stock and about $50 lost at the stop
+        assert p.qty * p.limit_price <= 0.008 * 50_000 * 1.01
+        assert p.qty * (p.limit_price - p.stop_loss) <= 0.001 * 50_000 * 1.6
+        assert p.stop_loss < p.limit_price < p.take_profit and p.qty == int(p.qty)
+    assert sum(p.qty * p.limit_price for p in ps) <= 50_000
+    first20 = ps[:20]  # a nightly cap of 20 keeps both groups in proportion
+    assert any(p.plan["features"]["group"] == "control" for p in first20)
+    assert all(p.plan["features"]["score"] is not None for p in sig)
+
+
+def _o(cid, sym, side, qty, px, at, typ="limit", limit=None, legs=None):
+    return {"client_order_id": cid, "symbol": sym, "side": side, "filled_qty": str(qty), "filled_avg_price": str(px),
+            "filled_at": at, "type": typ, "limit_price": limit, "legs": legs}  # fmt: skip
+
+
+def test_journal_pairs_entries_and_exits_and_answers_too_early():
+    from aurum import journal as J
+
+    buy = _o("AUR-SW-1", "ABC", "buy", 10, 19.0, "2026-12-07T14:31:00Z", limit="20.5")
+    stop_leg = {"symbol": "ABC", "side": "sell", "filled_qty": "10", "filled_avg_price": "18.5",
+                "filled_at": "2026-12-09T15:00:00Z", "type": "stop"}  # fmt: skip
+    buy["legs"] = [stop_leg]
+    win = _o("AUR-SW-2", "XYZ", "buy", 5, 40.0, "2026-12-07T14:32:00Z")
+    win_exit = _o("AUR-SW-3", "XYZ", "sell", 5, 44.0, "2026-12-10T15:00:00Z", typ="limit")
+    props = {
+        "AUR-SW-1": {"asof": "2026-12-04", "plan": {"stop": 18.6, "reference_price": 20.0, "entry_zone": [19.75, 20.25],
+                     "features": {"group": "signal", "score": 90.0, "setup": "strong trend"}}},
+        "AUR-SW-2": {"asof": "2026-12-04", "plan": {"stop": 38.0, "reference_price": 40.0, "entry_zone": [39.5, 40.5],
+                     "features": {"group": "control"}}},
+    }  # fmt: skip
+    spy = pd.Series([100.0, 101.0, 102.0, 103.0], index=pd.bdate_range("2026-12-07", periods=4))
+    j = J.build([buy, win, win_exit], props, spy)
+    a, x = j.set_index("symbol").loc["ABC"], j.set_index("symbol").loc["XYZ"]
+    assert a["group"] == "signal" and a["exit_kind"] == "stop" and a["filled_below_zone"]
+    assert abs(a["return"] - (18.5 / 19 - 1)) < 1e-12 and abs(a["market_return"] - 0.02) < 1e-12
+    assert abs(a["r_multiple"] - (18.5 - 19) / (19 - 18.6)) < 1e-9
+    assert x["group"] == "control" and x["exit_kind"] == "target" and abs(x["return"] - 0.1) < 1e-12
+    md = J.report(j, "2026-12-10")
+    assert "2 closed trades" in md and "too early" in md and "| control | 1 |" in md
+
+
+def test_journal_report_needs_30_a_side_and_t_of_2():
+    from aurum import journal as J
+
+    rng = np.random.default_rng(0)
+    rows = [{"group": "signal", "return": r, "excess_return": r, "r_multiple": r * 10, "pnl_usd": r * 100,
+             "filled_below_zone": False, "exit_kind": "stop", "score": 50 + i % 50}
+            for i, r in enumerate(rng.normal(0.03, 0.02, 40))]  # fmt: skip
+    rows += [{"group": "control", "return": r, "excess_return": r, "r_multiple": r * 10, "pnl_usd": r * 100,
+              "filled_below_zone": True, "exit_kind": "target", "score": None}
+             for r in rng.normal(0.0, 0.02, 40)]  # fmt: skip
+    md = J.report(pd.DataFrame(rows), "2027-03-01")
+    assert "Yes: the ranking and setup add value" in md

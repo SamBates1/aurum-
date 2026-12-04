@@ -20,6 +20,7 @@ import json
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 from . import assessment as AS
@@ -32,6 +33,37 @@ LIMITS = {
     "long-term": {"max_positions": 12, "candidates": 40, "exit_rank": 150},
     "swing": {"max_positions": 8, "candidates": 40, "exit_rank": None, "time_stop_days": 28},
 }
+
+
+def learning(pot: str, cfg: dict = CFG) -> dict:
+    """The higher-volume learning setup for a pot (D-051), or {} when it is off. Many small positions at a fixed small
+    risk, a broad entry rule whose filters (score, RSI, market state) are recorded instead of applied, and a share of
+    entries picked at random from the eligible pool as a comparison group, all with the same plan, stop, target and
+    exits. Its purpose is data: each closed trade is one row in research/orders/trade-journal.csv."""
+    return ((cfg.get("experiment") or {}).get("learning") or {}).get(pot) or {}
+
+
+def _clean(x):
+    return None if x is None or (isinstance(x, float) and not np.isfinite(x)) else round(float(x), 4)
+
+
+def features(group: str, daily: pd.DataFrame, score, rank, setup, regime, verdict) -> dict:
+    """What was known at the close an entry was planned from: recorded with the order so the journal can later ask
+    which of these mattered (instead of guessing in advance and filtering on them)."""
+    t = AS._technicals(daily)
+    return {
+        "group": group,
+        "score": _clean(score),
+        "rank": rank,
+        "setup": setup or "",
+        "verdict": verdict,
+        "rsi14": _clean(t["rsi14"]),
+        "adx": _clean(t["adx"]),
+        "atr_pct": _clean(t["atr_pct"]),
+        "vs_sma50": _clean(t["close"] / t["sma50"] - 1) if t["sma50"] else None,
+        "drawdown_1y": _clean(t["drawdown"]),
+        "regime": (regime or {}).get("state", ""),
+    }
 
 
 @dataclass
@@ -86,6 +118,7 @@ def propose(
     open_buys: set[str] | None = None,
     known_levels: dict[str, dict] | None = None,
     notes: list[str] | None = None,
+    control_pool: list[str] | None = None,
 ) -> list[Proposal]:
     """Order proposals for one pot. `held`: {symbol: {qty, cost}}; `state`: what was planned per held symbol.
 
@@ -161,9 +194,13 @@ def propose(
     # only real exits free a slot: a protective stop/target order (a "sell" with both legs) keeps the position open
     exits = sum(1 for p in out if p.side == "sell" and not (p.take_profit and p.stop_loss))
     waiting = set(open_buys or set()) - set(held)  # buys already working at Alpaca use a slot too (audit F8)
-    open_slots = lim["max_positions"] - (len(held) - exits) - len(waiting)
+    learn = learning(pot)
+    open_slots = learn.get("max_positions", lim["max_positions"]) - (len(held) - exits) - len(waiting)
+    control_slots = int(round(max(open_slots, 0) * float(learn.get("control_share", 0)))) if learn else 0
+    open_slots -= control_slots
     cash = pot_cash
-    for s in ranks[: lim["candidates"]]:
+    entries: list[Proposal] = []
+    for s in ranks if learn else ranks[: lim["candidates"]]:
         if s in waiting:
             continue
         if s in held:
@@ -196,11 +233,15 @@ def propose(
         else:
             setup = AS.detect_setup(d)
             a = AS.swing(s, d, score, status, setup, [], regime)
-        if a.verdict != "BUY":
+        if learn:
+            # broad entry (D-051): any ranked name with a breakout or strong-trend setup. Score, RSI and market state
+            # are recorded in the features, not used as filters, so the journal can show whether they matter.
+            # Pullbacks stay out: EXP-051a found them reliably harmful.
+            if not setup or "pullback" in setup:
+                continue
+        elif a.verdict != "BUY":
             continue
-        plan = IP.build(
-            s, d, pot, "BUY", pot_value, usd_per_gbp, setup=setup, fractionable=s in (fractionable or set())
-        )
+        plan = _plan(s, d, pot, pot_value, usd_per_gbp, setup, fractionable, learn)
         if plan.action != "BUY" or plan.shares <= 0:
             continue
         qty = plan.tranches[0][2] if (pot == "long-term" and plan.tranches) else plan.shares
@@ -210,31 +251,77 @@ def propose(
         cost = qty * plan.price
         if qty <= 0 or cost > cash:
             continue
-        target = next((t[1] for t in plan.targets if t[0] == "2R"), None)
-        out.append(
-            Proposal(
-                pot,
-                s,
-                "buy",
-                qty,
-                "limit",
-                plan.entry_zone[1],
-                take_profit=target if pot == "swing" else None,
-                stop_loss=plan.stop if pot == "swing" else None,
-                reason=f"{a.verdict} ({status}): {a.why}",
-                plan={
-                    "stop": plan.stop,
-                    "targets": plan.targets,
-                    "entry_zone": plan.entry_zone,
-                    "tranches": plan.tranches,
-                    "max_loss_usd": plan.max_loss_usd,
-                    "reasons": plan.reasons,
-                },
-            )
-        )
+        p = _entry(pot, s, qty, plan, f"{a.verdict} ({status}): {a.why}")
+        if learn:
+            p.plan["features"] = features("signal", d, score, pos_rank.get(s), setup, regime, a.verdict)
+        entries.append(p)
         cash -= cost
         open_slots -= 1
-    return out
+    # 3. comparison group (D-051): stocks drawn at random from the same eligible pool (liquidity, price, daily range,
+    # no earnings soon), with the same plan, stop, target and exits. The gap between the two groups is what the
+    # ranking and setup rules add; without it there is nothing to compare the signal trades with.
+    control: list[Proposal] = []
+    taken = set(held) | waiting | {p.symbol for p in entries}
+    for s in control_pool or []:
+        if len(control) >= control_slots:
+            break
+        d = daily.get(s)
+        if s in taken or d is None or len(d) < 200:
+            continue
+        setup = AS.detect_setup(d)
+        plan = _plan(s, d, pot, pot_value, usd_per_gbp, setup, fractionable, learn)
+        qty = float(int(plan.shares))
+        if plan.action != "BUY" or qty <= 0 or qty * plan.price > cash:
+            continue
+        p = _entry(pot, s, qty, plan, "COMPARISON GROUP: picked at random from the eligible pool (D-051)")
+        p.plan["features"] = features("control", d, None, None, setup, regime, "random")
+        control.append(p)
+        taken.add(s)
+        cash -= qty * plan.price
+    # interleave (4 signal : 1 comparison) so a nightly cap on new buys keeps both groups in proportion
+    k = max(int(round(len(entries) / max(len(control), 1))), 1)
+    merged: list[Proposal] = []
+    for i, p in enumerate(entries):
+        merged.append(p)
+        if control and (i + 1) % k == 0:
+            merged.append(control.pop(0))
+    return out + merged + control
+
+
+def _plan(s, d, pot, pot_value, usd_per_gbp, setup, fractionable, learn) -> IP.Plan:
+    if not learn:
+        return IP.build(
+            s, d, pot, "BUY", pot_value, usd_per_gbp, setup=setup, fractionable=s in (fractionable or set())
+        )
+    risk = dict(CFG.get("plan_risk") or {})
+    risk[f"{'swing_risk_per_trade' if pot == 'swing' else 'long_term_risk_per_position'}"] = learn["risk_per_trade"]
+    return IP.build(
+        s, d, pot, "BUY", pot_value, usd_per_gbp, position_cap=learn["max_position"], setup=setup,
+        fractionable=False, cfg={**CFG, "plan_risk": risk},
+    )  # fmt: skip
+
+
+def _entry(pot: str, s: str, qty: float, plan: IP.Plan, reason: str) -> Proposal:
+    target = next((t[1] for t in plan.targets if t[0] == "2R"), None)
+    return Proposal(
+        pot,
+        s,
+        "buy",
+        qty,
+        "limit",
+        plan.entry_zone[1],
+        take_profit=target if pot == "swing" else None,
+        stop_loss=plan.stop if pot == "swing" else None,
+        reason=reason,
+        plan={
+            "stop": plan.stop,
+            "targets": plan.targets,
+            "entry_zone": plan.entry_zone,
+            "tranches": plan.tranches,
+            "max_loss_usd": plan.max_loss_usd,
+            "reasons": plan.reasons,
+        },
+    )
 
 
 def save(proposals: list[Proposal], asof: str, notes: list[str], folder: Path | None = None) -> Path:
@@ -428,7 +515,7 @@ def approve(p: dict, asof: str, broker, latest_trade=None, market_open: bool | N
         return f"failed: {type(e).__name__}: {str(e)[:200]}"
 
 
-AUTO_DEFAULTS = {"max_new_buys_per_day": 4, "pause_buys_below": 0.85, "max_limit_above_close": 0.03}
+AUTO_DEFAULTS = {"max_new_buys_per_day": 20, "pause_buys_below": 0.85, "max_limit_above_close": 0.03}
 
 
 def auto_review(

@@ -46,7 +46,7 @@ Close of 2026-12-03. Alpaca SIP daily prices, 3,190 instruments analysed. What t
 | 2. filter: volatility band | 2,056 | daily range 1% to 6% |
 | 3. analyse | 2,032 | 200+ days of history, signals computed |
 | 4. rank | 2,032 | equal weights (untested) |
-| 5. risk check | 92 | 8 dropped: earnings within 8 weeks |
+| 5. risk check | 255 | 45 dropped: earnings within 8 weeks |
 
 **Live test (owner decision D-045):** ranked by trend_strength alone. This signal did NOT pass its test (EXP-051a); it is being tried with paper money to learn, not because it is proven.
 
@@ -100,4 +100,4 @@ Close of 2026-12-03. Alpaca SIP daily prices, 3,190 instruments analysed. What t
 | 14 | VTV | 83 | 91% | 88% | 70% |
 | 15 | LVHI | 83 | 88% | 87% | 73% |
 
-Run time 104s.
+Run time 185s.

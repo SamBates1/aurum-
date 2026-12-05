@@ -147,3 +147,43 @@
 {"time": "2026-12-05 04:00:36.063062+00:00", "event": "submitted", "client_order_id": "AUR-SW-f2ebf86496aab68a7e59", "id": "436506db-ecf7-4f40-978f-952471939a03", "status": "accepted"}
 {"time": "2026-12-05 04:00:36.865609+00:00", "event": "check", "client_order_id": "AUR-SW-7eb8ceedf3cb665bbe8f", "symbol": "UPST", "side": "buy", "qty": 23.0, "ok": true, "reasons": []}
 {"time": "2026-12-05 04:00:37.034354+00:00", "event": "submitted", "client_order_id": "AUR-SW-7eb8ceedf3cb665bbe8f", "id": "a9d58f8e-8a03-435f-981e-268eae177167", "status": "accepted"}
+{"time": "2026-12-05 13:29:17.800914+00:00", "event": "check", "client_order_id": "AUR-SW-ee344413935c966c5eef", "symbol": "PGNY", "side": "buy", "qty": 10.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:17.821616+00:00", "event": "submitted", "client_order_id": "AUR-SW-ee344413935c966c5eef", "id": "62594f26-211f-4f1d-ae9e-edf2a0a4a5c7", "status": "accepted"}
+{"time": "2026-12-05 13:29:17.916947+00:00", "event": "check", "client_order_id": "AUR-SW-fb743486a90ddf6e126e", "symbol": "ATEN", "side": "buy", "qty": 11.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:17.935590+00:00", "event": "submitted", "client_order_id": "AUR-SW-fb743486a90ddf6e126e", "id": "8dacc47a-9407-49d1-8939-b60ff6ef6a2b", "status": "accepted"}
+{"time": "2026-12-05 13:29:18.039469+00:00", "event": "check", "client_order_id": "AUR-SW-13276bcd7445ed9f13a2", "symbol": "RXO", "side": "buy", "qty": 13.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:18.057700+00:00", "event": "submitted", "client_order_id": "AUR-SW-13276bcd7445ed9f13a2", "id": "d15c07c6-2b53-4ae1-a121-2324e663c50c", "status": "accepted"}
+{"time": "2026-12-05 13:29:18.162010+00:00", "event": "check", "client_order_id": "AUR-SW-48c5b438871d7f9ee61e", "symbol": "BOX", "side": "buy", "qty": 7.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:18.180485+00:00", "event": "submitted", "client_order_id": "AUR-SW-48c5b438871d7f9ee61e", "id": "22dfbe5a-c9bc-4e02-8352-b51c43e1f8c3", "status": "accepted"}
+{"time": "2026-12-05 13:29:18.271987+00:00", "event": "check", "client_order_id": "AUR-SW-345cfc681ea23f8ffbe9", "symbol": "IDEQ", "side": "buy", "qty": 12.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:18.289640+00:00", "event": "submitted", "client_order_id": "AUR-SW-345cfc681ea23f8ffbe9", "id": "fc29b291-d031-4f57-b3ee-484da5730717", "status": "accepted"}
+{"time": "2026-12-05 13:29:18.392721+00:00", "event": "check", "client_order_id": "AUR-SW-43d39863ff9812dbb639", "symbol": "EPAM", "side": "buy", "qty": 2.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:18.407686+00:00", "event": "submitted", "client_order_id": "AUR-SW-43d39863ff9812dbb639", "id": "9d59c330-b1fc-43fc-adbf-84f67f0569b5", "status": "accepted"}
+{"time": "2026-12-05 13:29:18.495852+00:00", "event": "check", "client_order_id": "AUR-SW-ba551664358ba5546d4a", "symbol": "FCN", "side": "buy", "qty": 1.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:18.511575+00:00", "event": "submitted", "client_order_id": "AUR-SW-ba551664358ba5546d4a", "id": "e9a4121e-7272-4f0d-a539-49c64ccb89a0", "status": "accepted"}
+{"time": "2026-12-05 13:29:18.602633+00:00", "event": "check", "client_order_id": "AUR-SW-6d7905f9eea829fa7d3a", "symbol": "CERT", "side": "buy", "qty": 35.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:18.620696+00:00", "event": "submitted", "client_order_id": "AUR-SW-6d7905f9eea829fa7d3a", "id": "9e17c43f-1562-46f0-8708-4e2de31241cb", "status": "accepted"}
+{"time": "2026-12-05 13:29:18.718097+00:00", "event": "check", "client_order_id": "AUR-SW-76cf9d22e470a3527549", "symbol": "KNSA", "side": "buy", "qty": 3.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:18.736137+00:00", "event": "submitted", "client_order_id": "AUR-SW-76cf9d22e470a3527549", "id": "6cd23323-a451-4fa2-8f19-426993646cb2", "status": "accepted"}
+{"time": "2026-12-05 13:29:18.832870+00:00", "event": "check", "client_order_id": "AUR-SW-cc21171679a5925640a4", "symbol": "RDDT", "side": "buy", "qty": 4.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:18.852326+00:00", "event": "submitted", "client_order_id": "AUR-SW-cc21171679a5925640a4", "id": "d919bf8f-160c-4037-9b51-5107a112cb90", "status": "accepted"}
+{"time": "2026-12-05 13:29:18.939114+00:00", "event": "check", "client_order_id": "AUR-SW-60ed42378173627b5feb", "symbol": "PCOR", "side": "buy", "qty": 4.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:18.955962+00:00", "event": "submitted", "client_order_id": "AUR-SW-60ed42378173627b5feb", "id": "bf74a2e3-1983-4a50-873f-318ae699fdb3", "status": "accepted"}
+{"time": "2026-12-05 13:29:19.052053+00:00", "event": "check", "client_order_id": "AUR-SW-4d6c8bb09a21cca88ee2", "symbol": "AVPT", "side": "buy", "qty": 21.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:19.069433+00:00", "event": "submitted", "client_order_id": "AUR-SW-4d6c8bb09a21cca88ee2", "id": "4e6670fa-ca0d-4ea3-b988-72e23ac18250", "status": "accepted"}
+{"time": "2026-12-05 13:29:19.164359+00:00", "event": "check", "client_order_id": "AUR-SW-5c6987250917af89b4ff", "symbol": "SIBN", "side": "buy", "qty": 15.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:19.184700+00:00", "event": "submitted", "client_order_id": "AUR-SW-5c6987250917af89b4ff", "id": "f9d8df72-8245-4aa6-abf0-2d4c9fd609f9", "status": "accepted"}
+{"time": "2026-12-05 13:29:19.283675+00:00", "event": "check", "client_order_id": "AUR-SW-c44b3ce2d636fae591f0", "symbol": "KSS", "side": "buy", "qty": 14.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:19.306639+00:00", "event": "submitted", "client_order_id": "AUR-SW-c44b3ce2d636fae591f0", "id": "930c6423-6cdb-4cba-a203-0d5151022e53", "status": "accepted"}
+{"time": "2026-12-05 13:29:19.406414+00:00", "event": "check", "client_order_id": "AUR-SW-1e94c91aa312214ac4dd", "symbol": "PFG", "side": "buy", "qty": 3.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:19.428833+00:00", "event": "submitted", "client_order_id": "AUR-SW-1e94c91aa312214ac4dd", "id": "d28214ed-aec4-4bd1-8527-94618f071418", "status": "accepted"}
+{"time": "2026-12-05 13:29:19.542691+00:00", "event": "check", "client_order_id": "AUR-SW-74b65e9af4433158d5cd", "symbol": "EXPO", "side": "buy", "qty": 4.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:19.561106+00:00", "event": "submitted", "client_order_id": "AUR-SW-74b65e9af4433158d5cd", "id": "73425754-a70c-4c93-9f42-acc2e0f55d9d", "status": "accepted"}
+{"time": "2026-12-05 13:29:19.661928+00:00", "event": "check", "client_order_id": "AUR-SW-ad0e774a85ab92ed32f6", "symbol": "CRAI", "side": "buy", "qty": 1.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:19.680289+00:00", "event": "submitted", "client_order_id": "AUR-SW-ad0e774a85ab92ed32f6", "id": "86e51c11-43d1-4787-be15-90b084824daf", "status": "accepted"}
+{"time": "2026-12-05 13:29:19.766028+00:00", "event": "check", "client_order_id": "AUR-SW-d6c3ebee8cfcdc18491b", "symbol": "CBRL", "side": "buy", "qty": 5.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:19.781811+00:00", "event": "submitted", "client_order_id": "AUR-SW-d6c3ebee8cfcdc18491b", "id": "eee1f57c-a650-4c6e-ad89-3291bc2c9981", "status": "accepted"}
+{"time": "2026-12-05 13:29:19.865855+00:00", "event": "check", "client_order_id": "AUR-SW-40eb20ea6d3e5037d352", "symbol": "TGLS", "side": "buy", "qty": 7.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:19.889038+00:00", "event": "submitted", "client_order_id": "AUR-SW-40eb20ea6d3e5037d352", "id": "74db6617-e567-4ae1-9701-a2b8888f9db3", "status": "accepted"}
+{"time": "2026-12-05 13:29:19.987012+00:00", "event": "check", "client_order_id": "AUR-SW-6226155bea0bd85efabe", "symbol": "BCS", "side": "buy", "qty": 18.0, "ok": true, "reasons": []}
+{"time": "2026-12-05 13:29:20.007294+00:00", "event": "submitted", "client_order_id": "AUR-SW-6226155bea0bd85efabe", "id": "d931b21e-6627-4b61-b1de-c77b5dd94ee8", "status": "accepted"}

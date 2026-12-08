@@ -100,4 +100,4 @@ Close of 2026-12-07. Alpaca SIP daily prices, 3,139 instruments analysed. What t
 | 14 | GCOW | 84 | 91% | 91% | 70% |
 | 15 | FDL | 84 | 94% | 94% | 64% |
 
-Run time 249s.
+Run time 197s.

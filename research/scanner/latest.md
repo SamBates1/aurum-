@@ -88,10 +88,10 @@ Close of 2026-12-08. Alpaca SIP daily prices, 3,139 instruments analysed. What t
 | 2 | FELV | 86 | 94% | 93% | 71% |
 | 3 | SCHD | 86 | 96% | 96% | 67% |
 | 4 | IWX | 86 | 94% | 94% | 69% |
-| 5 | VONV | 86 | 94% | 93% | 70% |
-| 6 | IWD | 86 | 94% | 93% | 70% |
-| 7 | TVAL | 85 | 92% | 93% | 72% |
-| 8 | LVHI | 85 | 92% | 92% | 73% |
+| 5 | IWD | 86 | 94% | 93% | 70% |
+| 6 | VONV | 86 | 94% | 93% | 70% |
+| 7 | LVHI | 85 | 92% | 92% | 73% |
+| 8 | TVAL | 85 | 92% | 93% | 72% |
 | 9 | IUS | 85 | 92% | 92% | 71% |
 | 10 | DIVB | 85 | 98% | 97% | 59% |
 | 11 | IFLO | 84 | 94% | 95% | 64% |
@@ -100,4 +100,4 @@ Close of 2026-12-08. Alpaca SIP daily prices, 3,139 instruments analysed. What t
 | 14 | PVAL | 84 | 90% | 91% | 70% |
 | 15 | FDV | 84 | 93% | 92% | 66% |
 
-Run time 223s.
+Run time 225s.

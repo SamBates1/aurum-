@@ -2,18 +2,18 @@
   "cash": 0.0,
   "positions": {
     "GLD": {
-      "qty": 8.2452389459905,
+      "qty": 8.206167074202902,
       "entry_price": 359.6466437141752,
-      "entry_fee": 0.8896117540640665,
-      "last_price": 352.7099914550781,
+      "entry_fee": 0.8853961337984544,
+      "last_price": 338.1400146484375,
       "stop": 0.0,
       "opened": "2026-10-30T22:55:53"
     },
     "SPY": {
-      "qty": 9.226692574086053,
-      "entry_price": 760.0171163222271,
-      "entry_fee": 1.4024888566697178,
-      "last_price": 724.75,
+      "qty": 9.245549160433482,
+      "entry_price": 759.9313395644203,
+      "entry_fee": 1.4051965116993834,
+      "last_price": 703.5,
       "stop": 0.0,
       "opened": "2026-10-30T22:55:53"
     }
@@ -518,6 +518,26 @@
       "fee": 0.0034,
       "pnl": null,
       "reason": "spy-gld-70-30-daily rebalance 70% -> 70% (decided 2026-12-07)"
+    },
+    {
+      "time": "2026-12-10 (official open)",
+      "ticker": "GLD",
+      "side": "SELL",
+      "qty": 0.039072,
+      "price": 346.67,
+      "fee": 0.0041,
+      "pnl": -0.52,
+      "reason": "spy-gld-70-30-daily rebalance 30% -> 30% (decided 2026-12-09)"
+    },
+    {
+      "time": "2026-12-10 (official open)",
+      "ticker": "SPY",
+      "side": "BUY",
+      "qty": 0.018857,
+      "price": 717.96,
+      "fee": 0.0027,
+      "pnl": null,
+      "reason": "spy-gld-70-30-daily rebalance 70% -> 70% (decided 2026-12-09)"
     }
   ],
   "history": [
@@ -636,31 +656,31 @@
     {
       "time": "2026-12-09",
       "equity": 9595.22
+    },
+    {
+      "time": "2026-12-10",
+      "equity": 9279.08
     }
   ],
   "stopped_out": {},
-  "fees": 2.685360309215786,
-  "realised_pnl": -19.8911024937903,
+  "fees": 2.692131478140628,
+  "realised_pnl": -20.40640286273797,
   "spec_hash": "9245b2081d68",
   "strategy_id": "spy-gld-70-30-daily",
   "role": "shadow",
   "pending": {
-    "decided": "2026-12-09",
+    "decided": "2026-12-10",
     "targets": {
       "SPY": 0.7,
       "GLD": 0.3
     },
     "signals": []
   },
-  "last_decided": "2026-12-09",
+  "last_decided": "2026-12-10",
   "peak_equity": 10168.191332483366,
-  "last_processed": "2026-12-09",
+  "last_processed": "2026-12-10",
   "started": "2026-10-29",
   "orders_by_day": {
-    "2026-11-20": {
-      "SPY": "SELL 70%->70%",
-      "GLD": "BUY 30%->30%"
-    },
     "2026-11-23": {
       "GLD": "SELL 30%->30%",
       "SPY": "BUY 70%->70%"
@@ -696,7 +716,11 @@
     "2026-12-08": {
       "GLD": "SELL 30%->30%",
       "SPY": "BUY 70%->70%"
+    },
+    "2026-12-10": {
+      "GLD": "SELL 30%->30%",
+      "SPY": "BUY 70%->70%"
     }
   },
-  "last_executed": "2026-12-10T10:31:30"
+  "last_executed": "2026-12-11T11:38:04"
 }

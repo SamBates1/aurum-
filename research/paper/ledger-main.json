@@ -5,7 +5,7 @@
       "qty": 8.58268914615085,
       "entry_price": 360.53952502501767,
       "entry_fee": 0.9283196004571806,
-      "last_price": 352.7099914550781,
+      "last_price": 338.1400146484375,
       "stop": 0.0,
       "opened": "2026-10-30T22:55:53"
     },
@@ -13,7 +13,7 @@
       "qty": 9.06278984353525,
       "entry_price": 761.3800048828125,
       "entry_fee": 1.3800453950645544,
-      "last_price": 724.75,
+      "last_price": 703.5,
       "stop": 0.0,
       "opened": "2026-10-30T22:55:53"
     }
@@ -176,6 +176,10 @@
     {
       "time": "2026-12-09",
       "equity": 9595.46
+    },
+    {
+      "time": "2026-12-10",
+      "equity": 9277.82
     }
   ],
   "stopped_out": {},
@@ -185,9 +189,9 @@
   "strategy_id": "spy-gld-70-30-monthly",
   "role": "main",
   "pending": null,
-  "last_decided": "2026-12-09",
+  "last_decided": "2026-12-10",
   "peak_equity": 10139.182089150197,
-  "last_processed": "2026-12-09",
+  "last_processed": "2026-12-10",
   "started": "2026-10-29",
   "orders_by_day": {
     "2026-10-30": {

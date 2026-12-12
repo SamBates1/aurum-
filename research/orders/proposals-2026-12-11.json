@@ -1,1178 +1,12 @@
 {
  "asof": "2026-12-11",
- "created": "2026-12-11 21:06:08+00:00",
+ "created": "2026-12-12 12:06:31+00:00",
  "notes": [
-  "long-term: value $47,950, cash $37,747, 12 positions, 0 proposals (live-test)",
-  "swing: value $47,256, cash $14,178, 64 positions, 41 proposals (live-test)"
+  "long-term: value $47,947, cash $37,747, 12 positions, 0 proposals (live-test)",
+  "swing: value $47,263, cash $14,178, 64 positions, 36 proposals (live-test)"
  ],
  "mode": "auto",
  "proposals": [
-  {
-   "pot": "swing",
-   "symbol": "VCEL",
-   "side": "buy",
-   "qty": 6.0,
-   "type": "limit",
-   "limit_price": 62.08,
-   "take_profit": 70.07,
-   "stop_loss": 57.29,
-   "reason": "BUY (live-test): Score 96/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 57.29,
-    "targets": [
-     [
-      "2R",
-      70.07,
-      2.0
-     ],
-     [
-      "3R",
-      74.33,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     61.02,
-     62.08
-    ],
-    "tranches": [],
-    "max_loss_usd": 25.56,
-    "reasons": {
-     "stop": "two daily ranges ($4.26) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 95.5,
-     "rank": 9,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "BUY",
-     "rsi14": 62.4349,
-     "adx": 44.1263,
-     "atr_pct": 0.0346,
-     "vs_sma50": 0.2135,
-     "drawdown_1y": -0.0236,
-     "regime": "mixed"
-    },
-    "reference_price": 61.55
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "ENOV",
-   "side": "buy",
-   "qty": 13.0,
-   "type": "limit",
-   "limit_price": 28.34,
-   "take_profit": 32.22,
-   "stop_loss": 25.92,
-   "reason": "BUY (live-test): Score 93/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 25.92,
-    "targets": [
-     [
-      "resistance",
-      28.69,
-      0.3189532349270801
-     ],
-     [
-      "2R",
-      32.22,
-      2.0
-     ],
-     [
-      "3R",
-      34.32,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     27.7,
-     28.34
-    ],
-    "tranches": [],
-    "max_loss_usd": 27.31,
-    "reasons": {
-     "stop": "under support at $26.24 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 93.4,
-     "rank": 14,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "BUY",
-     "rsi14": 56.1207,
-     "adx": 28.5322,
-     "atr_pct": 0.0458,
-     "vs_sma50": 0.1679,
-     "drawdown_1y": -0.1082,
-     "regime": "mixed"
-    },
-    "reference_price": 28.02
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "VNT",
-   "side": "buy",
-   "qty": 8.0,
-   "type": "limit",
-   "limit_price": 44.23,
-   "take_profit": 47.12,
-   "stop_loss": 42.28,
-   "reason": "BUY (live-test): Score 86/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 42.28,
-    "targets": [
-     [
-      "resistance",
-      44.21,
-      0.198411160627785
-     ],
-     [
-      "2R",
-      47.12,
-      2.0
-     ],
-     [
-      "3R",
-      48.73,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     43.55,
-     44.23
-    ],
-    "tranches": [],
-    "max_loss_usd": 12.9,
-    "reasons": {
-     "stop": "under support at $42.62 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 86.4,
-     "rank": 26,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "BUY",
-     "rsi14": 54.4629,
-     "adx": 56.9928,
-     "atr_pct": 0.0312,
-     "vs_sma50": 0.1186,
-     "drawdown_1y": -0.0518,
-     "regime": "mixed"
-    },
-    "reference_price": 43.89
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "PRCT",
-   "side": "buy",
-   "qty": 13.0,
-   "type": "limit",
-   "limit_price": 28.22,
-   "take_profit": 30.94,
-   "stop_loss": 26.24,
-   "reason": "BUY (live-test): Score 83/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 26.24,
-    "targets": [
-     [
-      "resistance",
-      28.46,
-      0.41850695248668357
-     ],
-     [
-      "2R",
-      30.94,
-      2.0
-     ],
-     [
-      "3R",
-      32.51,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     27.4,
-     28.22
-    ],
-    "tranches": [],
-    "max_loss_usd": 20.35,
-    "reasons": {
-     "stop": "under support at $26.66 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 82.7,
-     "rank": 32,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "BUY",
-     "rsi14": 63.6584,
-     "adx": 48.4421,
-     "atr_pct": 0.059,
-     "vs_sma50": 0.2636,
-     "drawdown_1y": -0.2296,
-     "regime": "mixed"
-    },
-    "reference_price": 27.81
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "YELP",
-   "side": "buy",
-   "qty": 19.0,
-   "type": "limit",
-   "limit_price": 19.2,
-   "take_profit": 21.38,
-   "stop_loss": 17.78,
-   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
-   "plan": {
-    "stop": 17.78,
-    "targets": [
-     [
-      "resistance",
-      20.45,
-      1.2266446530243673
-     ],
-     [
-      "2R",
-      21.38,
-      2.0
-     ],
-     [
-      "3R",
-      22.58,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     18.76,
-     19.2
-    ],
-    "tranches": [],
-    "max_loss_usd": 22.77,
-    "reasons": {
-     "stop": "under support at $18.00 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
-    },
-    "features": {
-     "group": "control",
-     "score": null,
-     "rank": null,
-     "setup": "",
-     "verdict": "random",
-     "rsi14": 45.8442,
-     "adx": 10.6703,
-     "atr_pct": 0.046,
-     "vs_sma50": -0.025,
-     "drawdown_1y": -0.3936,
-     "regime": "mixed"
-    },
-    "reference_price": 18.98
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "ATAT",
-   "side": "buy",
-   "qty": 9.0,
-   "type": "limit",
-   "limit_price": 42.15,
-   "take_profit": 46.36,
-   "stop_loss": 39.63,
-   "reason": "BUY (live-test): Score 80/100; setup: breakout to a 20-day high on above-average volume; LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 39.63,
-    "targets": [
-     [
-      "resistance",
-      41.99,
-      0.053478318998174935
-     ],
-     [
-      "2R",
-      46.36,
-      2.0
-     ],
-     [
-      "3R",
-      48.6,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     41.59,
-     42.15
-    ],
-    "tranches": [],
-    "max_loss_usd": 20.2,
-    "reasons": {
-     "stop": "two daily ranges ($2.24) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "breakout to a 20-day high on above-average volume"
-    },
-    "features": {
-     "group": "signal",
-     "score": 80.2,
-     "rank": 36,
-     "setup": "breakout to a 20-day high on above-average volume",
-     "verdict": "BUY",
-     "rsi14": 71.7461,
-     "adx": 40.3912,
-     "atr_pct": 0.0268,
-     "vs_sma50": 0.1753,
-     "drawdown_1y": 0.0,
-     "regime": "mixed"
-    },
-    "reference_price": 41.87
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "SITE",
-   "side": "buy",
-   "qty": 3.0,
-   "type": "limit",
-   "limit_price": 117.35,
-   "take_profit": 131.01,
-   "stop_loss": 109.16,
-   "reason": "MONITOR (live-test): Score 79/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 109.16,
-    "targets": [
-     [
-      "resistance",
-      117.83,
-      0.19080526489183114
-     ],
-     [
-      "2R",
-      131.01,
-      2.0
-     ],
-     [
-      "3R",
-      138.29,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     115.53,
-     117.35
-    ],
-    "tranches": [],
-    "max_loss_usd": 21.85,
-    "reasons": {
-     "stop": "two daily ranges ($7.28) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 79.4,
-     "rank": 37,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 56.1401,
-     "adx": 29.4965,
-     "atr_pct": 0.0313,
-     "vs_sma50": 0.0913,
-     "drawdown_1y": -0.2867,
-     "regime": "mixed"
-    },
-    "reference_price": 116.44
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "TFX",
-   "side": "buy",
-   "qty": 2.0,
-   "type": "limit",
-   "limit_price": 168.16,
-   "take_profit": 185.79,
-   "stop_loss": 157.57,
-   "reason": "MONITOR (live-test): Score 76/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 157.57,
-    "targets": [
-     [
-      "resistance",
-      170.79,
-      0.4055496750894845
-     ],
-     [
-      "2R",
-      185.79,
-      2.0
-     ],
-     [
-      "3R",
-      195.2,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     165.8,
-     168.16
-    ],
-    "tranches": [],
-    "max_loss_usd": 18.81,
-    "reasons": {
-     "stop": "two daily ranges ($9.41) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 76.5,
-     "rank": 43,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 60.8986,
-     "adx": 34.216,
-     "atr_pct": 0.0282,
-     "vs_sma50": 0.1314,
-     "drawdown_1y": -0.0132,
-     "regime": "mixed"
-    },
-    "reference_price": 166.98
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "PSN",
-   "side": "buy",
-   "qty": 6.0,
-   "type": "limit",
-   "limit_price": 60.87,
-   "take_profit": 62.12,
-   "stop_loss": 59.5,
-   "reason": "MONITOR (live-test): Score 76/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 59.5,
-    "targets": [
-     [
-      "resistance",
-      62.1,
-      1.9848379300975958
-     ],
-     [
-      "2R",
-      62.12,
-      2.0
-     ],
-     [
-      "3R",
-      62.99,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     59.87,
-     60.87
-    ],
-    "tranches": [],
-    "max_loss_usd": 5.24,
-    "reasons": {
-     "stop": "under support at $60.00 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 76.1,
-     "rank": 44,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 73.473,
-     "adx": 37.1771,
-     "atr_pct": 0.0334,
-     "vs_sma50": 0.202,
-     "drawdown_1y": -0.1699,
-     "regime": "mixed"
-    },
-    "reference_price": 60.37
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "JTEK",
-   "side": "buy",
-   "qty": 4.0,
-   "type": "limit",
-   "limit_price": 85.53,
-   "take_profit": 86.72,
-   "stop_loss": 83.88,
-   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
-   "plan": {
-    "stop": 83.88,
-    "targets": [
-     [
-      "resistance",
-      86.07,
-      1.3167803299511793
-     ],
-     [
-      "2R",
-      86.72,
-      2.0
-     ],
-     [
-      "3R",
-      87.66,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     84.12,
-     85.53
-    ],
-    "tranches": [],
-    "max_loss_usd": 3.78,
-    "reasons": {
-     "stop": "under support at $84.59 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
-    },
-    "features": {
-     "group": "control",
-     "score": null,
-     "rank": null,
-     "setup": "",
-     "verdict": "random",
-     "rsi14": 42.3158,
-     "adx": 27.1456,
-     "atr_pct": 0.0334,
-     "vs_sma50": -0.0956,
-     "drawdown_1y": -0.2396,
-     "regime": "mixed"
-    },
-    "reference_price": 84.826
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "STN",
-   "side": "buy",
-   "qty": 4.0,
-   "type": "limit",
-   "limit_price": 90.09,
-   "take_profit": 93.82,
-   "stop_loss": 87.29,
-   "reason": "MONITOR (live-test): Score 75/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 87.29,
-    "targets": [
-     [
-      "resistance",
-      92.21,
-      1.258788301406944
-     ],
-     [
-      "2R",
-      93.82,
-      2.0
-     ],
-     [
-      "3R",
-      96.0,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     88.85,
-     90.09
-    ],
-    "tranches": [],
-    "max_loss_usd": 8.71,
-    "reasons": {
-     "stop": "under support at $87.91 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 74.9,
-     "rank": 46,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 62.7403,
-     "adx": 42.8988,
-     "atr_pct": 0.0276,
-     "vs_sma50": 0.1518,
-     "drawdown_1y": -0.1223,
-     "regime": "mixed"
-    },
-    "reference_price": 89.47
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "TNL",
-   "side": "buy",
-   "qty": 4.0,
-   "type": "limit",
-   "limit_price": 83.33,
-   "take_profit": 91.87,
-   "stop_loss": 78.21,
-   "reason": "MONITOR (live-test): Score 74/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 78.21,
-    "targets": [
-     [
-      "resistance",
-      85.69,
-      0.6435519297144624
-     ],
-     [
-      "2R",
-      91.87,
-      2.0
-     ],
-     [
-      "3R",
-      96.42,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     82.19,
-     83.33
-    ],
-    "tranches": [],
-    "max_loss_usd": 18.21,
-    "reasons": {
-     "stop": "two daily ranges ($4.55) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 74.5,
-     "rank": 47,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 61.7986,
-     "adx": 44.3776,
-     "atr_pct": 0.0275,
-     "vs_sma50": 0.1277,
-     "drawdown_1y": -0.0274,
-     "regime": "mixed"
-    },
-    "reference_price": 82.76
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "FWONA",
-   "side": "buy",
-   "qty": 3.0,
-   "type": "limit",
-   "limit_price": 110.46,
-   "take_profit": 119.64,
-   "stop_loss": 104.95,
-   "reason": "MONITOR (live-test): Score 72/100; setup: breakout to a 20-day high on above-average volume; LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 104.95,
-    "targets": [
-     [
-      "2R",
-      119.64,
-      2.0
-     ],
-     [
-      "3R",
-      124.54,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     109.23,
-     110.46
-    ],
-    "tranches": [],
-    "max_loss_usd": 14.69,
-    "reasons": {
-     "stop": "two daily ranges ($4.90) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "breakout to a 20-day high on above-average volume"
-    },
-    "features": {
-     "group": "signal",
-     "score": 71.6,
-     "rank": 52,
-     "setup": "breakout to a 20-day high on above-average volume",
-     "verdict": "MONITOR",
-     "rsi14": 73.4923,
-     "adx": 39.8839,
-     "atr_pct": 0.0223,
-     "vs_sma50": 0.154,
-     "drawdown_1y": 0.0,
-     "regime": "mixed"
-    },
-    "reference_price": 109.845
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "ALH",
-   "side": "buy",
-   "qty": 14.0,
-   "type": "limit",
-   "limit_price": 26.76,
-   "take_profit": 29.58,
-   "stop_loss": 25.06,
-   "reason": "MONITOR (live-test): Score 71/100; setup: breakout to a 20-day high on above-average volume; LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 25.06,
-    "targets": [
-     [
-      "resistance",
-      26.81,
-      0.1593202336696751
-     ],
-     [
-      "2R",
-      29.58,
-      2.0
-     ],
-     [
-      "3R",
-      31.09,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     26.38,
-     26.76
-    ],
-    "tranches": [],
-    "max_loss_usd": 21.09,
-    "reasons": {
-     "stop": "two daily ranges ($1.51) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "breakout to a 20-day high on above-average volume"
-    },
-    "features": {
-     "group": "signal",
-     "score": 70.8,
-     "rank": 54,
-     "setup": "breakout to a 20-day high on above-average volume",
-     "verdict": "MONITOR",
-     "rsi14": 66.5636,
-     "adx": 32.9741,
-     "atr_pct": 0.0283,
-     "vs_sma50": 0.1405,
-     "drawdown_1y": -0.0514,
-     "regime": "mixed"
-    },
-    "reference_price": 26.57
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "LZB",
-   "side": "buy",
-   "qty": 14.0,
-   "type": "limit",
-   "limit_price": 26.27,
-   "take_profit": 29.84,
-   "stop_loss": 24.12,
-   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
-   "plan": {
-    "stop": 24.12,
-    "targets": [
-     [
-      "2R",
-      29.84,
-      2.0
-     ],
-     [
-      "resistance",
-      30.54,
-      2.3648825798719058
-     ],
-     [
-      "3R",
-      31.75,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     25.79,
-     26.27
-    ],
-    "tranches": [],
-    "max_loss_usd": 26.7,
-    "reasons": {
-     "stop": "two daily ranges ($1.91) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
-    },
-    "features": {
-     "group": "control",
-     "score": null,
-     "rank": null,
-     "setup": "",
-     "verdict": "random",
-     "rsi14": 31.2503,
-     "adx": 27.0649,
-     "atr_pct": 0.0366,
-     "vs_sma50": -0.124,
-     "drawdown_1y": -0.3714,
-     "regime": "mixed"
-    },
-    "reference_price": 26.03
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "DLTR",
-   "side": "buy",
-   "qty": 2.0,
-   "type": "limit",
-   "limit_price": 149.43,
-   "take_profit": 163.69,
-   "stop_loss": 139.97,
-   "reason": "MONITOR (live-test): Score 68/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 139.97,
-    "targets": [
-     [
-      "resistance",
-      148.53,
-      0.08284742161116135
-     ],
-     [
-      "2R",
-      163.69,
-      2.0
-     ],
-     [
-      "3R",
-      171.6,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     146.33,
-     149.43
-    ],
-    "tranches": [],
-    "max_loss_usd": 15.81,
-    "reasons": {
-     "stop": "under support at $141.52 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 67.9,
-     "rank": 58,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 55.7513,
-     "adx": 31.8351,
-     "atr_pct": 0.0418,
-     "vs_sma50": 0.0985,
-     "drawdown_1y": -0.0438,
-     "regime": "mixed"
-    },
-    "reference_price": 147.88
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "BBIO",
-   "side": "buy",
-   "qty": 4.0,
-   "type": "limit",
-   "limit_price": 90.71,
-   "take_profit": 103.41,
-   "stop_loss": 83.09,
-   "reason": "MONITOR (live-test): Score 68/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 83.09,
-    "targets": [
-     [
-      "resistance",
-      92.25,
-      0.35282406880174805
-     ],
-     [
-      "2R",
-      103.41,
-      2.0
-     ],
-     [
-      "3R",
-      110.18,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     89.01,
-     90.71
-    ],
-    "tranches": [],
-    "max_loss_usd": 27.1,
-    "reasons": {
-     "stop": "two daily ranges ($6.77) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 67.5,
-     "rank": 59,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 64.6246,
-     "adx": 40.0168,
-     "atr_pct": 0.0377,
-     "vs_sma50": 0.1791,
-     "drawdown_1y": -0.0138,
-     "regime": "mixed"
-    },
-    "reference_price": 89.86
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "GPGI",
-   "side": "buy",
-   "qty": 23.0,
-   "type": "limit",
-   "limit_price": 16.35,
-   "take_profit": 17.92,
-   "stop_loss": 15.27,
-   "reason": "MONITOR (live-test): Score 67/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 15.27,
-    "targets": [
-     [
-      "resistance",
-      16.37,
-      0.24890548258773143
-     ],
-     [
-      "2R",
-      17.92,
-      2.0
-     ],
-     [
-      "3R",
-      18.8,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     15.95,
-     16.35
-    ],
-    "tranches": [],
-    "max_loss_usd": 20.33,
-    "reasons": {
-     "stop": "under support at $15.47 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 67.1,
-     "rank": 60,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 62.4463,
-     "adx": 26.1207,
-     "atr_pct": 0.0505,
-     "vs_sma50": 0.1904,
-     "drawdown_1y": -0.3784,
-     "regime": "mixed"
-    },
-    "reference_price": 16.15
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "EW",
-   "side": "buy",
-   "qty": 3.0,
-   "type": "limit",
-   "limit_price": 106.4,
-   "take_profit": 111.99,
-   "stop_loss": 102.75,
-   "reason": "MONITOR (live-test): Score 67/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 102.75,
-    "targets": [
-     [
-      "resistance",
-      108.0,
-      0.7040233963798883
-     ],
-     [
-      "2R",
-      111.99,
-      2.0
-     ],
-     [
-      "3R",
-      115.08,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     105.26,
-     106.4
-    ],
-    "tranches": [],
-    "max_loss_usd": 9.25,
-    "reasons": {
-     "stop": "under support at $103.32 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 66.7,
-     "rank": 61,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 58.6507,
-     "adx": 26.4497,
-     "atr_pct": 0.0216,
-     "vs_sma50": 0.0857,
-     "drawdown_1y": -0.019,
-     "regime": "mixed"
-    },
-    "reference_price": 105.83
-   },
-   "status": "submitted"
-  },
-  {
-   "pot": "swing",
-   "symbol": "IOT",
-   "side": "buy",
-   "qty": 9.0,
-   "type": "limit",
-   "limit_price": 41.41,
-   "take_profit": 43.96,
-   "stop_loss": 39.3,
-   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
-   "plan": {
-    "stop": 39.3,
-    "targets": [
-     [
-      "resistance",
-      42.0,
-      0.7405099169685997
-     ],
-     [
-      "2R",
-      43.96,
-      2.0
-     ],
-     [
-      "3R",
-      45.51,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     40.29,
-     41.41
-    ],
-    "tranches": [],
-    "max_loss_usd": 13.98,
-    "reasons": {
-     "stop": "under support at $39.86 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
-    },
-    "features": {
-     "group": "control",
-     "score": null,
-     "rank": null,
-     "setup": "",
-     "verdict": "random",
-     "rsi14": 48.997,
-     "adx": 9.6901,
-     "atr_pct": 0.0551,
-     "vs_sma50": -0.013,
-     "drawdown_1y": -0.0906,
-     "regime": "mixed"
-    },
-    "reference_price": 40.85
-   },
-   "status": "submitted"
-  },
   {
    "pot": "swing",
    "symbol": "IPAR",
@@ -1217,8 +51,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 66.3,
-     "rank": 62,
+     "score": 66.1,
+     "rank": 61,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
      "rsi14": 54.9321,
@@ -1230,7 +64,7 @@
     },
     "reference_price": 137.31
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -1276,8 +110,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 65.0,
-     "rank": 63,
+     "score": 65.3,
+     "rank": 62,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
      "rsi14": 62.3022,
@@ -1289,7 +123,7 @@
     },
     "reference_price": 29.08
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -1335,8 +169,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 64.6,
-     "rank": 64,
+     "score": 64.9,
+     "rank": 63,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
      "rsi14": 58.2221,
@@ -1348,7 +182,7 @@
     },
     "reference_price": 170.31
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -1359,7 +193,7 @@
    "limit_price": 126.76,
    "take_profit": 143.17,
    "stop_loss": 116.92,
-   "reason": "MONITOR (live-test): Score 63/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "reason": "MONITOR (live-test): Score 63/100; setup: breakout to a 20-day high on above-average volume; LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
    "plan": {
     "stop": 116.92,
     "targets": [
@@ -1385,13 +219,13 @@
      "entry": "the next open, if it is within a quarter of a daily range of the last close",
      "size": "position limit: at most 1% of the pot in one position",
      "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
+     "setup": "breakout to a 20-day high on above-average volume"
     },
     "features": {
      "group": "signal",
-     "score": 63.0,
-     "rank": 66,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "score": 63.2,
+     "rank": 65,
+     "setup": "breakout to a 20-day high on above-average volume",
      "verdict": "MONITOR",
      "rsi14": 66.8299,
      "adx": 28.4849,
@@ -1402,45 +236,45 @@
     },
     "reference_price": 125.67
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
-   "symbol": "MYRG",
+   "symbol": "FLUT",
    "side": "buy",
-   "qty": 1.0,
+   "qty": 5.0,
    "type": "limit",
-   "limit_price": 277.99,
-   "take_profit": 293.31,
-   "stop_loss": 264.25,
+   "limit_price": 68.73,
+   "take_profit": 73.08,
+   "stop_loss": 65.46,
    "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
    "plan": {
-    "stop": 264.25,
+    "stop": 65.46,
     "targets": [
      [
-      "resistance",
-      283.69,
-      1.0065631233985564
-     ],
-     [
       "2R",
-      293.31,
+      73.08,
       2.0
      ],
      [
       "3R",
-      303.0,
+      75.62,
       3.0
+     ],
+     [
+      "resistance",
+      82.03,
+      5.5249418832294035
      ]
     ],
     "entry_zone": [
-     269.89,
-     277.99
+     67.27,
+     68.73
     ],
     "tranches": [],
-    "max_loss_usd": 9.69,
+    "max_loss_usd": 12.7,
     "reasons": {
-     "stop": "under support at $268.30 by a quarter of a daily range",
+     "stop": "under support at $66.19 by a quarter of a daily range",
      "entry": "the next open, if it is within a quarter of a daily range of the last close",
      "size": "position limit: at most 1% of the pot in one position",
      "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
@@ -1451,16 +285,16 @@
      "rank": null,
      "setup": "",
      "verdict": "random",
-     "rsi14": 48.0354,
-     "adx": 16.2277,
-     "atr_pct": 0.0591,
-     "vs_sma50": -0.0249,
-     "drawdown_1y": -0.4534,
+     "rsi14": 38.9621,
+     "adx": 25.0036,
+     "atr_pct": 0.043,
+     "vs_sma50": -0.107,
+     "drawdown_1y": -0.6964,
      "regime": "mixed"
     },
-    "reference_price": 273.94
+    "reference_price": 68.0
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -1506,8 +340,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 62.1,
-     "rank": 67,
+     "score": 62.4,
+     "rank": 66,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
      "rsi14": 65.5719,
@@ -1519,7 +353,7 @@
     },
     "reference_price": 98.61
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -1530,7 +364,7 @@
    "limit_price": 67.96,
    "take_profit": 74.51,
    "stop_loss": 64.02,
-   "reason": "MONITOR (live-test): Score 61/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "reason": "MONITOR (live-test): Score 60/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
    "plan": {
     "stop": 64.02,
     "targets": [
@@ -1565,8 +399,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 61.3,
-     "rank": 68,
+     "score": 60.3,
+     "rank": 67,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
      "rsi14": 56.1017,
@@ -1578,7 +412,66 @@
     },
     "reference_price": 67.52
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
+  },
+  {
+   "pot": "swing",
+   "symbol": "SHO",
+   "side": "buy",
+   "qty": 28.0,
+   "type": "limit",
+   "limit_price": 13.24,
+   "take_profit": 14.28,
+   "stop_loss": 12.61,
+   "reason": "MONITOR (live-test): Score 57/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 12.61,
+    "targets": [
+     [
+      "resistance",
+      13.22,
+      0.09003215434083743
+     ],
+     [
+      "2R",
+      14.28,
+      2.0
+     ],
+     [
+      "3R",
+      14.84,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     13.1,
+     13.24
+    ],
+    "tranches": [],
+    "max_loss_usd": 15.55,
+    "reasons": {
+     "stop": "two daily ranges ($0.56) below the entry: the setup has failed there",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 57.4,
+     "rank": 70,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 55.3878,
+     "adx": 25.1669,
+     "atr_pct": 0.0211,
+     "vs_sma50": 0.0479,
+     "drawdown_1y": -0.033,
+     "regime": "mixed"
+    },
+    "reference_price": 13.17
+   },
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -1624,8 +517,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 56.8,
-     "rank": 72,
+     "score": 57.0,
+     "rank": 71,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
      "rsi14": 54.0157,
@@ -1637,104 +530,45 @@
     },
     "reference_price": 56.58
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
-   "symbol": "SHO",
+   "symbol": "IEFA",
    "side": "buy",
-   "qty": 28.0,
+   "qty": 4.0,
    "type": "limit",
-   "limit_price": 13.24,
-   "take_profit": 14.28,
-   "stop_loss": 12.61,
-   "reason": "MONITOR (live-test): Score 56/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 12.61,
-    "targets": [
-     [
-      "resistance",
-      13.22,
-      0.09003215434083743
-     ],
-     [
-      "2R",
-      14.28,
-      2.0
-     ],
-     [
-      "3R",
-      14.84,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     13.1,
-     13.24
-    ],
-    "tranches": [],
-    "max_loss_usd": 15.55,
-    "reasons": {
-     "stop": "two daily ranges ($0.56) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 56.4,
-     "rank": 73,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 55.3878,
-     "adx": 25.1669,
-     "atr_pct": 0.0211,
-     "vs_sma50": 0.0479,
-     "drawdown_1y": -0.033,
-     "regime": "mixed"
-    },
-    "reference_price": 13.17
-   },
-   "status": "held back: 20 new buys already sent tonight"
-  },
-  {
-   "pot": "swing",
-   "symbol": "DXJ",
-   "side": "buy",
-   "qty": 6.0,
-   "type": "limit",
-   "limit_price": 57.35,
-   "take_profit": 57.8,
-   "stop_loss": 56.75,
+   "limit_price": 92.09,
+   "take_profit": 93.05,
+   "stop_loss": 91.16,
    "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
    "plan": {
-    "stop": 56.75,
+    "stop": 91.16,
     "targets": [
      [
-      "resistance",
-      57.59,
-      1.394032686611887
-     ],
-     [
       "2R",
-      57.8,
+      93.05,
       2.0
      ],
      [
       "3R",
-      58.15,
+      93.68,
       3.0
+     ],
+     [
+      "resistance",
+      93.96,
+      3.4533126452850986
      ]
     ],
     "entry_zone": [
-     56.85,
-     57.35
+     91.49,
+     92.09
     ],
     "tranches": [],
-    "max_loss_usd": 2.11,
+    "max_loss_usd": 2.51,
     "reasons": {
-     "stop": "under support at $57.00 by a quarter of a daily range",
+     "stop": "under support at $91.46 by a quarter of a daily range",
      "entry": "the next open, if it is within a quarter of a daily range of the last close",
      "size": "position limit: at most 1% of the pot in one position",
      "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
@@ -1745,16 +579,16 @@
      "rank": null,
      "setup": "",
      "verdict": "random",
-     "rsi14": 44.4976,
-     "adx": 11.4058,
-     "atr_pct": 0.0176,
-     "vs_sma50": -0.0276,
-     "drawdown_1y": -0.0684,
+     "rsi14": 38.1632,
+     "adx": 21.8094,
+     "atr_pct": 0.013,
+     "vs_sma50": -0.0373,
+     "drawdown_1y": -0.0949,
      "regime": "mixed"
     },
-    "reference_price": 57.1
+    "reference_price": 91.79
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -1800,8 +634,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 56.0,
-     "rank": 74,
+     "score": 56.2,
+     "rank": 73,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
      "rsi14": 49.4403,
@@ -1813,7 +647,7 @@
     },
     "reference_price": 19.46
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -1859,8 +693,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 55.6,
-     "rank": 75,
+     "score": 55.8,
+     "rank": 74,
      "setup": "breakout to a 20-day high on above-average volume",
      "verdict": "MONITOR",
      "rsi14": 60.996,
@@ -1872,7 +706,7 @@
     },
     "reference_price": 161.28
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -1883,7 +717,7 @@
    "limit_price": 45.16,
    "take_profit": 51.13,
    "stop_loss": 41.57,
-   "reason": "MONITOR (live-test): Score 55/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "reason": "MONITOR (live-test): Score 54/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
    "plan": {
     "stop": 41.57,
     "targets": [
@@ -1918,7 +752,7 @@
     },
     "features": {
      "group": "signal",
-     "score": 55.1,
+     "score": 54.5,
      "rank": 76,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
@@ -1931,119 +765,7 @@
     },
     "reference_price": 44.76
    },
-   "status": "held back: 20 new buys already sent tonight"
-  },
-  {
-   "pot": "swing",
-   "symbol": "LH",
-   "side": "buy",
-   "qty": 1.0,
-   "type": "limit",
-   "limit_price": 379.77,
-   "take_profit": 407.17,
-   "stop_loss": 363.32,
-   "reason": "MONITOR (live-test): Score 55/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
-   "plan": {
-    "stop": 363.32,
-    "targets": [
-     [
-      "2R",
-      407.17,
-      2.0
-     ],
-     [
-      "3R",
-      421.79,
-      3.0
-     ]
-    ],
-    "entry_zone": [
-     376.11,
-     379.77
-    ],
-    "tranches": [],
-    "max_loss_usd": 14.62,
-    "reasons": {
-     "stop": "two daily ranges ($14.62) below the entry: the setup has failed there",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
-     "setup": "strong trend (ADX above 25, above the 50-day average)"
-    },
-    "features": {
-     "group": "signal",
-     "score": 54.7,
-     "rank": 77,
-     "setup": "strong trend (ADX above 25, above the 50-day average)",
-     "verdict": "MONITOR",
-     "rsi14": 58.5643,
-     "adx": 38.56,
-     "atr_pct": 0.0193,
-     "vs_sma50": 0.0737,
-     "drawdown_1y": -0.0218,
-     "regime": "mixed"
-    },
-    "reference_price": 377.94
-   },
-   "status": "held back: 20 new buys already sent tonight"
-  },
-  {
-   "pot": "swing",
-   "symbol": "CLH",
-   "side": "buy",
-   "qty": 1.0,
-   "type": "limit",
-   "limit_price": 284.0,
-   "take_profit": 285.66,
-   "stop_loss": 280.83,
-   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
-   "plan": {
-    "stop": 280.83,
-    "targets": [
-     [
-      "2R",
-      285.66,
-      2.0
-     ],
-     [
-      "3R",
-      287.27,
-      3.0
-     ],
-     [
-      "resistance",
-      294.7,
-      7.618502521235681
-     ]
-    ],
-    "entry_zone": [
-     280.88,
-     284.0
-    ],
-    "tranches": [],
-    "max_loss_usd": 1.61,
-    "reasons": {
-     "stop": "under support at $282.39 by a quarter of a daily range",
-     "entry": "the next open, if it is within a quarter of a daily range of the last close",
-     "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
-    },
-    "features": {
-     "group": "control",
-     "score": null,
-     "rank": null,
-     "setup": "",
-     "verdict": "random",
-     "rsi14": 36.1118,
-     "adx": 32.3563,
-     "atr_pct": 0.0221,
-     "vs_sma50": -0.0622,
-     "drawdown_1y": -0.1345,
-     "regime": "mixed"
-    },
-    "reference_price": 282.44
-   },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -2089,8 +811,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 54.3,
-     "rank": 78,
+     "score": 54.1,
+     "rank": 77,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
      "rsi14": 47.8953,
@@ -2102,7 +824,65 @@
     },
     "reference_price": 83.09
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
+  },
+  {
+   "pot": "swing",
+   "symbol": "ESI",
+   "side": "buy",
+   "qty": 12.0,
+   "type": "limit",
+   "limit_price": 30.91,
+   "take_profit": 31.47,
+   "stop_loss": 30.1,
+   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
+   "plan": {
+    "stop": 30.1,
+    "targets": [
+     [
+      "2R",
+      31.47,
+      2.0
+     ],
+     [
+      "3R",
+      31.93,
+      3.0
+     ],
+     [
+      "resistance",
+      34.14,
+      7.85897561453338
+     ]
+    ],
+    "entry_zone": [
+     30.21,
+     30.91
+    ],
+    "tranches": [],
+    "max_loss_usd": 5.47,
+    "reasons": {
+     "stop": "under support at $30.45 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
+    },
+    "features": {
+     "group": "control",
+     "score": null,
+     "rank": null,
+     "setup": "",
+     "verdict": "random",
+     "rsi14": 42.8144,
+     "adx": 18.9709,
+     "atr_pct": 0.0453,
+     "vs_sma50": -0.091,
+     "drawdown_1y": -0.3745,
+     "regime": "mixed"
+    },
+    "reference_price": 30.56
+   },
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -2113,7 +893,7 @@
    "limit_price": 187.19,
    "take_profit": 192.73,
    "stop_loss": 182.86,
-   "reason": "MONITOR (live-test): Score 53/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "reason": "MONITOR (live-test): Score 54/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
    "plan": {
     "stop": 182.86,
     "targets": [
@@ -2148,8 +928,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 53.1,
-     "rank": 80,
+     "score": 53.7,
+     "rank": 78,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
      "rsi14": 49.6684,
@@ -2161,7 +941,120 @@
     },
     "reference_price": 186.15
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
+  },
+  {
+   "pot": "swing",
+   "symbol": "LH",
+   "side": "buy",
+   "qty": 1.0,
+   "type": "limit",
+   "limit_price": 379.77,
+   "take_profit": 407.17,
+   "stop_loss": 363.32,
+   "reason": "MONITOR (live-test): Score 53/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 363.32,
+    "targets": [
+     [
+      "2R",
+      407.17,
+      2.0
+     ],
+     [
+      "3R",
+      421.79,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     376.11,
+     379.77
+    ],
+    "tranches": [],
+    "max_loss_usd": 14.62,
+    "reasons": {
+     "stop": "two daily ranges ($14.62) below the entry: the setup has failed there",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 53.3,
+     "rank": 79,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 58.5643,
+     "adx": 38.56,
+     "atr_pct": 0.0193,
+     "vs_sma50": 0.0737,
+     "drawdown_1y": -0.0218,
+     "regime": "mixed"
+    },
+    "reference_price": 377.94
+   },
+   "status": "submitted"
+  },
+  {
+   "pot": "swing",
+   "symbol": "TSN",
+   "side": "buy",
+   "qty": 6.0,
+   "type": "limit",
+   "limit_price": 63.11,
+   "take_profit": 66.23,
+   "stop_loss": 60.99,
+   "reason": "MONITOR (live-test): Score 52/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 60.99,
+    "targets": [
+     [
+      "resistance",
+      63.32,
+      0.33210633946830126
+     ],
+     [
+      "2R",
+      66.23,
+      2.0
+     ],
+     [
+      "3R",
+      67.98,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     62.37,
+     63.11
+    ],
+    "tranches": [],
+    "max_loss_usd": 10.48,
+    "reasons": {
+     "stop": "under support at $61.36 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 51.7,
+     "rank": 81,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 56.6778,
+     "adx": 29.3564,
+     "atr_pct": 0.0234,
+     "vs_sma50": 0.0744,
+     "drawdown_1y": -0.0634,
+     "regime": "mixed"
+    },
+    "reference_price": 62.74
+   },
+   "status": "submitted"
   },
   {
    "pot": "swing",
@@ -2207,8 +1100,8 @@
     },
     "features": {
      "group": "signal",
-     "score": 51.0,
-     "rank": 83,
+     "score": 51.2,
+     "rank": 82,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
      "rsi14": 60.5915,
@@ -2220,45 +1113,103 @@
     },
     "reference_price": 112.81
    },
-   "status": "held back: 20 new buys already sent tonight"
+   "status": "submitted"
   },
   {
    "pot": "swing",
-   "symbol": "TSN",
+   "symbol": "HLT",
    "side": "buy",
-   "qty": 6.0,
+   "qty": 1.0,
    "type": "limit",
-   "limit_price": 63.11,
-   "take_profit": 66.23,
-   "stop_loss": 60.99,
-   "reason": "MONITOR (live-test): Score 51/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "limit_price": 366.91,
+   "take_profit": 390.7,
+   "stop_loss": 352.42,
+   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
    "plan": {
-    "stop": 60.99,
+    "stop": 352.42,
     "targets": [
      [
       "resistance",
-      63.32,
-      0.33210633946830126
+      381.18,
+      1.2537958459336769
      ],
      [
       "2R",
-      66.23,
+      390.7,
       2.0
      ],
      [
       "3R",
-      67.98,
+      403.46,
       3.0
      ]
     ],
     "entry_zone": [
-     62.37,
-     63.11
+     363.45,
+     366.91
     ],
     "tranches": [],
-    "max_loss_usd": 10.48,
+    "max_loss_usd": 12.76,
     "reasons": {
-     "stop": "under support at $61.36 by a quarter of a daily range",
+     "stop": "under support at $354.15 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
+    },
+    "features": {
+     "group": "control",
+     "score": null,
+     "rank": null,
+     "setup": "",
+     "verdict": "random",
+     "rsi14": 49.3378,
+     "adx": 20.4932,
+     "atr_pct": 0.019,
+     "vs_sma50": 0.0226,
+     "drawdown_1y": -0.038,
+     "regime": "mixed"
+    },
+    "reference_price": 365.18
+   },
+   "status": "submitted"
+  },
+  {
+   "pot": "swing",
+   "symbol": "MIDD",
+   "side": "buy",
+   "qty": 2.0,
+   "type": "limit",
+   "limit_price": 131.43,
+   "take_profit": 133.63,
+   "stop_loss": 128.84,
+   "reason": "MONITOR (live-test): Score 50/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 128.84,
+    "targets": [
+     [
+      "2R",
+      133.63,
+      2.0
+     ],
+     [
+      "resistance",
+      134.24,
+      2.381245454036816
+     ],
+     [
+      "3R",
+      135.23,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     129.45,
+     131.43
+    ],
+    "tranches": [],
+    "max_loss_usd": 3.19,
+    "reasons": {
+     "stop": "under support at $129.84 by a quarter of a daily range",
      "entry": "the next open, if it is within a quarter of a daily range of the last close",
      "size": "position limit: at most 1% of the pot in one position",
      "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
@@ -2266,134 +1217,886 @@
     },
     "features": {
      "group": "signal",
-     "score": 50.6,
+     "score": 50.4,
      "rank": 84,
      "setup": "strong trend (ADX above 25, above the 50-day average)",
      "verdict": "MONITOR",
-     "rsi14": 56.6778,
-     "adx": 29.3564,
-     "atr_pct": 0.0234,
-     "vs_sma50": 0.0744,
-     "drawdown_1y": -0.0634,
+     "rsi14": 49.835,
+     "adx": 33.467,
+     "atr_pct": 0.0304,
+     "vs_sma50": 0.0575,
+     "drawdown_1y": -0.0951,
      "regime": "mixed"
     },
-    "reference_price": 62.74
+    "reference_price": 130.44
    },
    "status": "held back: 20 new buys already sent tonight"
   },
   {
    "pot": "swing",
-   "symbol": "VBK",
+   "symbol": "FWONK",
+   "side": "buy",
+   "qty": 3.0,
+   "type": "limit",
+   "limit_price": 113.1,
+   "take_profit": 123.42,
+   "stop_loss": 106.91,
+   "reason": "MONITOR (live-test): Score 48/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 106.91,
+    "targets": [
+     [
+      "2R",
+      123.42,
+      2.0
+     ],
+     [
+      "3R",
+      128.92,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     111.72,
+     113.1
+    ],
+    "tranches": [],
+    "max_loss_usd": 16.51,
+    "reasons": {
+     "stop": "two daily ranges ($5.50) below the entry: the setup has failed there",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 47.5,
+     "rank": 85,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 68.806,
+     "adx": 35.8226,
+     "atr_pct": 0.0245,
+     "vs_sma50": 0.1133,
+     "drawdown_1y": -0.002,
+     "regime": "mixed"
+    },
+    "reference_price": 112.41
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "CALY",
+   "side": "buy",
+   "qty": 21.0,
+   "type": "limit",
+   "limit_price": 18.08,
+   "take_profit": 18.6,
+   "stop_loss": 17.58,
+   "reason": "MONITOR (live-test): Score 46/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 17.58,
+    "targets": [
+     [
+      "resistance",
+      18.0,
+      0.23510149247464673
+     ],
+     [
+      "2R",
+      18.6,
+      2.0
+     ],
+     [
+      "3R",
+      18.94,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     17.76,
+     18.08
+    ],
+    "tranches": [],
+    "max_loss_usd": 7.15,
+    "reasons": {
+     "stop": "under support at $17.74 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 46.3,
+     "rank": 88,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 60.8388,
+     "adx": 25.741,
+     "atr_pct": 0.0358,
+     "vs_sma50": 0.1379,
+     "drawdown_1y": -0.0885,
+     "regime": "mixed"
+    },
+    "reference_price": 17.92
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "ULS",
+   "side": "buy",
+   "qty": 4.0,
+   "type": "limit",
+   "limit_price": 82.11,
+   "take_profit": 84.25,
+   "stop_loss": 80.05,
+   "reason": "MONITOR (live-test): Score 46/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 80.05,
+    "targets": [
+     [
+      "resistance",
+      82.21,
+      0.5434123383712076
+     ],
+     [
+      "2R",
+      84.25,
+      2.0
+     ],
+     [
+      "3R",
+      85.65,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     80.79,
+     82.11
+    ],
+    "tranches": [],
+    "max_loss_usd": 5.59,
+    "reasons": {
+     "stop": "under support at $80.71 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 45.9,
+     "rank": 89,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 57.0601,
+     "adx": 25.5414,
+     "atr_pct": 0.0323,
+     "vs_sma50": 0.0733,
+     "drawdown_1y": -0.2194,
+     "regime": "mixed"
+    },
+    "reference_price": 81.45
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "EGO",
+   "side": "buy",
+   "qty": 12.0,
+   "type": "limit",
+   "limit_price": 30.65,
+   "take_profit": 31.08,
+   "stop_loss": 29.82,
+   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
+   "plan": {
+    "stop": 29.82,
+    "targets": [
+     [
+      "2R",
+      31.08,
+      2.0
+     ],
+     [
+      "3R",
+      31.49,
+      3.0
+     ],
+     [
+      "resistance",
+      32.0,
+      4.2120918147124335
+     ]
+    ],
+    "entry_zone": [
+     29.83,
+     30.65
+    ],
+    "tranches": [],
+    "max_loss_usd": 5.01,
+    "reasons": {
+     "stop": "under support at $30.23 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
+    },
+    "features": {
+     "group": "control",
+     "score": null,
+     "rank": null,
+     "setup": "",
+     "verdict": "random",
+     "rsi14": 47.3066,
+     "adx": 18.3456,
+     "atr_pct": 0.0539,
+     "vs_sma50": -0.0738,
+     "drawdown_1y": -0.3875,
+     "regime": "mixed"
+    },
+    "reference_price": 30.24
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "VIK",
+   "side": "buy",
+   "qty": 3.0,
+   "type": "limit",
+   "limit_price": 102.11,
+   "take_profit": 112.27,
+   "stop_loss": 95.82,
+   "reason": "MONITOR (live-test): Score 45/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 95.82,
+    "targets": [
+     [
+      "resistance",
+      105.76,
+      0.8134124878030992
+     ],
+     [
+      "2R",
+      112.27,
+      2.0
+     ],
+     [
+      "3R",
+      117.75,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     100.49,
+     102.11
+    ],
+    "tranches": [],
+    "max_loss_usd": 16.45,
+    "reasons": {
+     "stop": "under support at $96.63 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 45.0,
+     "rank": 90,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 59.7703,
+     "adx": 50.6335,
+     "atr_pct": 0.0321,
+     "vs_sma50": 0.1189,
+     "drawdown_1y": -0.0643,
+     "regime": "mixed"
+    },
+    "reference_price": 101.3
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "RELX",
+   "side": "buy",
+   "qty": 9.0,
+   "type": "limit",
+   "limit_price": 42.01,
+   "take_profit": 45.35,
+   "stop_loss": 40.01,
+   "reason": "MONITOR (live-test): Score 45/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 40.01,
+    "targets": [
+     [
+      "resistance",
+      42.15,
+      0.19969302721771942
+     ],
+     [
+      "2R",
+      45.35,
+      2.0
+     ],
+     [
+      "3R",
+      47.12,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     41.57,
+     42.01
+    ],
+    "tranches": [],
+    "max_loss_usd": 16.0,
+    "reasons": {
+     "stop": "two daily ranges ($1.78) below the entry: the setup has failed there",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 44.6,
+     "rank": 91,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 57.9342,
+     "adx": 26.4602,
+     "atr_pct": 0.0213,
+     "vs_sma50": 0.0635,
+     "drawdown_1y": -0.0335,
+     "regime": "mixed"
+    },
+    "reference_price": 41.79
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "AHR",
+   "side": "buy",
+   "qty": 6.0,
+   "type": "limit",
+   "limit_price": 62.34,
+   "take_profit": 67.44,
+   "stop_loss": 59.28,
+   "reason": "MONITOR (live-test): Score 44/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 59.28,
+    "targets": [
+     [
+      "2R",
+      67.44,
+      2.0
+     ],
+     [
+      "3R",
+      70.16,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     61.66,
+     62.34
+    ],
+    "tranches": [],
+    "max_loss_usd": 16.32,
+    "reasons": {
+     "stop": "two daily ranges ($2.72) below the entry: the setup has failed there",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 44.2,
+     "rank": 92,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 65.4503,
+     "adx": 26.3349,
+     "atr_pct": 0.0219,
+     "vs_sma50": 0.1054,
+     "drawdown_1y": -0.0045,
+     "regime": "mixed"
+    },
+    "reference_price": 62.0
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "ALKS",
+   "side": "buy",
+   "qty": 7.0,
+   "type": "limit",
+   "limit_price": 53.99,
+   "take_profit": 60.46,
+   "stop_loss": 49.94,
+   "reason": "MONITOR (live-test): Score 44/100; setup: breakout to a 20-day high on above-average volume; LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 49.94,
+    "targets": [
+     [
+      "resistance",
+      53.88,
+      0.12258457979655447
+     ],
+     [
+      "2R",
+      60.46,
+      2.0
+     ],
+     [
+      "3R",
+      63.97,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     52.9,
+     53.99
+    ],
+    "tranches": [],
+    "max_loss_usd": 24.55,
+    "reasons": {
+     "stop": "under support at $50.49 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "breakout to a 20-day high on above-average volume"
+    },
+    "features": {
+     "group": "signal",
+     "score": 43.8,
+     "rank": 93,
+     "setup": "breakout to a 20-day high on above-average volume",
+     "verdict": "MONITOR",
+     "rsi14": 63.7204,
+     "adx": 32.5754,
+     "atr_pct": 0.041,
+     "vs_sma50": 0.1617,
+     "drawdown_1y": -0.0321,
+     "regime": "mixed"
+    },
+    "reference_price": 53.445
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "CGGR",
+   "side": "buy",
+   "qty": 8.0,
+   "type": "limit",
+   "limit_price": 44.95,
+   "take_profit": 45.76,
+   "stop_loss": 44.16,
+   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
+   "plan": {
+    "stop": 44.16,
+    "targets": [
+     [
+      "resistance",
+      45.0,
+      0.5809595202398922
+     ],
+     [
+      "2R",
+      45.76,
+      2.0
+     ],
+     [
+      "3R",
+      46.29,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     44.43,
+     44.95
+    ],
+    "tranches": [],
+    "max_loss_usd": 4.27,
+    "reasons": {
+     "stop": "under support at $44.42 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
+    },
+    "features": {
+     "group": "control",
+     "score": null,
+     "rank": null,
+     "setup": "",
+     "verdict": "random",
+     "rsi14": 47.4985,
+     "adx": 26.3387,
+     "atr_pct": 0.0236,
+     "vs_sma50": -0.0261,
+     "drawdown_1y": -0.078,
+     "regime": "mixed"
+    },
+    "reference_price": 44.69
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "LOW",
    "side": "buy",
    "qty": 1.0,
    "type": "limit",
-   "limit_price": 319.61,
-   "take_profit": 327.59,
-   "stop_loss": 312.9,
-   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
+   "limit_price": 230.06,
+   "take_profit": 240.56,
+   "stop_loss": 222.67,
+   "reason": "MONITOR (live-test): Score 42/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
    "plan": {
-    "stop": 312.9,
+    "stop": 222.67,
     "targets": [
      [
       "resistance",
-      321.44,
-      0.7433295797328819
+      234.7,
+      1.0180293501048197
      ],
      [
       "2R",
-      327.59,
+      240.56,
       2.0
      ],
      [
       "3R",
-      332.49,
+      246.52,
       3.0
      ]
     ],
     "entry_zone": [
-     315.99,
-     319.61
+     227.2,
+     230.06
     ],
     "tranches": [],
-    "max_loss_usd": 4.9,
+    "max_loss_usd": 5.96,
     "reasons": {
-     "stop": "under support at $314.71 by a quarter of a daily range",
+     "stop": "under support at $224.10 by a quarter of a daily range",
      "entry": "the next open, if it is within a quarter of a daily range of the last close",
      "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
     },
     "features": {
-     "group": "control",
-     "score": null,
-     "rank": null,
-     "setup": "",
-     "verdict": "random",
-     "rsi14": 45.0489,
-     "adx": 20.9183,
-     "atr_pct": 0.0227,
-     "vs_sma50": -0.0322,
-     "drawdown_1y": -0.1315,
+     "group": "signal",
+     "score": 42.1,
+     "rank": 96,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 52.0707,
+     "adx": 31.2905,
+     "atr_pct": 0.0251,
+     "vs_sma50": 0.0694,
+     "drawdown_1y": -0.1906,
      "regime": "mixed"
     },
-    "reference_price": 317.8
+    "reference_price": 228.63
    },
    "status": "held back: 20 new buys already sent tonight"
   },
   {
    "pot": "swing",
-   "symbol": "SHLD",
+   "symbol": "CAR",
    "side": "buy",
-   "qty": 5.0,
+   "qty": 2.0,
    "type": "limit",
-   "limit_price": 63.92,
-   "take_profit": 66.73,
-   "stop_loss": 62.1,
-   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
+   "limit_price": 139.69,
+   "take_profit": 149.92,
+   "stop_loss": 131.54,
+   "reason": "MONITOR (live-test): Score 41/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
    "plan": {
-    "stop": 62.1,
+    "stop": 131.54,
     "targets": [
      [
       "resistance",
-      64.86,
-      0.7904900529230324
+      149.53,
+      1.9357960209155578
      ],
      [
       "2R",
-      66.73,
+      149.92,
       2.0
      ],
      [
       "3R",
-      68.27,
+      156.05,
       3.0
      ]
     ],
     "entry_zone": [
-     63.36,
-     63.92
+     135.65,
+     139.69
     ],
     "tranches": [],
-    "max_loss_usd": 7.72,
+    "max_loss_usd": 12.25,
     "reasons": {
-     "stop": "under support at $62.38 by a quarter of a daily range",
+     "stop": "under support at $133.56 by a quarter of a daily range",
      "entry": "the next open, if it is within a quarter of a daily range of the last close",
      "size": "position limit: at most 1% of the pot in one position",
-     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)"
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 40.9,
+     "rank": 98,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 57.744,
+     "adx": 35.6359,
+     "atr_pct": 0.0586,
+     "vs_sma50": 0.1482,
+     "drawdown_1y": -0.8072,
+     "regime": "mixed"
+    },
+    "reference_price": 137.67
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "R",
+   "side": "buy",
+   "qty": 1.0,
+   "type": "limit",
+   "limit_price": 280.53,
+   "take_profit": 292.66,
+   "stop_loss": 271.2,
+   "reason": "MONITOR (live-test): Score 40/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 271.2,
+    "targets": [
+     [
+      "resistance",
+      282.06,
+      0.5185991532575753
+     ],
+     [
+      "2R",
+      292.66,
+      2.0
+     ],
+     [
+      "3R",
+      299.81,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     276.17,
+     280.53
+    ],
+    "tranches": [],
+    "max_loss_usd": 7.15,
+    "reasons": {
+     "stop": "under support at $273.38 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 40.1,
+     "rank": 99,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 46.0761,
+     "adx": 27.2117,
+     "atr_pct": 0.0314,
+     "vs_sma50": 0.0324,
+     "drawdown_1y": -0.0802,
+     "regime": "mixed"
+    },
+    "reference_price": 278.35
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "FTDR",
+   "side": "buy",
+   "qty": 4.0,
+   "type": "limit",
+   "limit_price": 93.36,
+   "take_profit": 102.47,
+   "stop_loss": 87.75,
+   "reason": "MONITOR (live-test): Score 40/100; setup: strong trend (ADX above 25, above the 50-day average); LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 87.75,
+    "targets": [
+     [
+      "resistance",
+      93.43,
+      0.15693987623150904
+     ],
+     [
+      "2R",
+      102.47,
+      2.0
+     ],
+     [
+      "3R",
+      107.38,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     91.96,
+     93.36
+    ],
+    "tranches": [],
+    "max_loss_usd": 19.63,
+    "reasons": {
+     "stop": "under support at $88.45 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "strong trend (ADX above 25, above the 50-day average)"
+    },
+    "features": {
+     "group": "signal",
+     "score": 39.7,
+     "rank": 100,
+     "setup": "strong trend (ADX above 25, above the 50-day average)",
+     "verdict": "MONITOR",
+     "rsi14": 50.4096,
+     "adx": 33.4001,
+     "atr_pct": 0.0301,
+     "vs_sma50": 0.0461,
+     "drawdown_1y": -0.0801,
+     "regime": "mixed"
+    },
+    "reference_price": 92.66
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "IHE",
+   "side": "buy",
+   "qty": 3.0,
+   "type": "limit",
+   "limit_price": 106.8,
+   "take_profit": 111.8,
+   "stop_loss": 103.54,
+   "reason": "COMPARISON GROUP: picked at random from the eligible pool (D-051)",
+   "plan": {
+    "stop": 103.54,
+    "targets": [
+     [
+      "resistance",
+      108.36,
+      0.7514410398823768
+     ],
+     [
+      "2R",
+      111.8,
+      2.0
+     ],
+     [
+      "3R",
+      114.55,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     105.78,
+     106.8
+    ],
+    "tranches": [],
+    "max_loss_usd": 8.26,
+    "reasons": {
+     "stop": "under support at $104.05 by a quarter of a daily range",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "pullback in an uptrend (2-day RSI below 10, above the 200-day average)"
     },
     "features": {
      "group": "control",
      "score": null,
      "rank": null,
-     "setup": "",
+     "setup": "pullback in an uptrend (2-day RSI below 10, above the 200-day average)",
      "verdict": "random",
-     "rsi14": 61.254,
-     "adx": 20.7953,
-     "atr_pct": 0.0178,
-     "vs_sma50": 0.0459,
-     "drawdown_1y": -0.1817,
+     "rsi14": 45.6957,
+     "adx": 23.1845,
+     "atr_pct": 0.0194,
+     "vs_sma50": 0.0083,
+     "drawdown_1y": -0.0431,
      "regime": "mixed"
     },
-    "reference_price": 63.64
+    "reference_price": 106.29
+   },
+   "status": "held back: 20 new buys already sent tonight"
+  },
+  {
+   "pot": "swing",
+   "symbol": "LLYVK",
+   "side": "buy",
+   "qty": 3.0,
+   "type": "limit",
+   "limit_price": 114.96,
+   "take_profit": 124.36,
+   "stop_loss": 109.31,
+   "reason": "MONITOR (live-test): Score 39/100; setup: breakout to a 20-day high on above-average volume; LIVE TEST: the ranking signal failed its test (EXP-051a) and is being tried with paper money",
+   "plan": {
+    "stop": 109.31,
+    "targets": [
+     [
+      "2R",
+      124.36,
+      2.0
+     ],
+     [
+      "3R",
+      129.38,
+      3.0
+     ]
+    ],
+    "entry_zone": [
+     113.7,
+     114.96
+    ],
+    "tranches": [],
+    "max_loss_usd": 15.05,
+    "reasons": {
+     "stop": "two daily ranges ($5.02) below the entry: the setup has failed there",
+     "entry": "the next open, if it is within a quarter of a daily range of the last close",
+     "size": "position limit: at most 1% of the pot in one position",
+     "targets": "2 and 3 times the risk per share, and the nearest resistance (where sellers appeared before)",
+     "setup": "breakout to a 20-day high on above-average volume"
+    },
+    "features": {
+     "group": "signal",
+     "score": 39.3,
+     "rank": 101,
+     "setup": "breakout to a 20-day high on above-average volume",
+     "verdict": "MONITOR",
+     "rsi14": 67.4138,
+     "adx": 30.3969,
+     "atr_pct": 0.0219,
+     "vs_sma50": 0.0884,
+     "drawdown_1y": 0.0,
+     "regime": "mixed"
+    },
+    "reference_price": 114.33
    },
    "status": "held back: 20 new buys already sent tonight"
   }

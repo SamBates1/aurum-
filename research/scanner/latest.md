@@ -43,10 +43,10 @@ Close of 2026-12-11. Alpaca SIP daily prices, 3,139 instruments analysed. What t
 | 2. filter: kind | 3,895 | kinds: stock, etf |
 | 2. filter: price | 3,612 | price at least $10 |
 | 2. filter: volume | 2,488 | at least $20M traded a day |
-| 2. filter: volatility band | 1,977 | daily range 1% to 6% |
-| 3. analyse | 1,953 | 200+ days of history, signals computed |
-| 4. rank | 1,953 | equal weights (untested) |
-| 5. risk check | 198 | 102 dropped: earnings within 8 weeks |
+| 2. filter: volatility band | 1,976 | daily range 1% to 6% |
+| 3. analyse | 1,952 | 200+ days of history, signals computed |
+| 4. rank | 1,952 | equal weights (untested) |
+| 5. risk check | 206 | 94 dropped: earnings within 8 weeks |
 
 **Live test (owner decision D-045):** ranked by trend_strength alone. This signal did NOT pass its test (EXP-051a); it is being tried with paper money to learn, not because it is proven.
 
@@ -86,11 +86,11 @@ Close of 2026-12-11. Alpaca SIP daily prices, 3,139 instruments analysed. What t
 |---|---|---|---|---|---|
 | 1 | JMMF | 93 | 88% | - | 98% |
 | 2 | HDV | 87 | 96% | 94% | 71% |
-| 3 | FELV | 86 | 93% | 93% | 70% |
+| 3 | FELV | 85 | 93% | 93% | 70% |
 | 4 | SCHD | 85 | 95% | 95% | 66% |
 | 5 | LVHI | 85 | 92% | 91% | 73% |
-| 6 | IWX | 85 | 93% | 93% | 68% |
-| 7 | VONV | 85 | 93% | 92% | 69% |
+| 6 | VONV | 85 | 93% | 92% | 69% |
+| 7 | IWX | 85 | 93% | 93% | 68% |
 | 8 | IWD | 85 | 93% | 92% | 69% |
 | 9 | IUS | 84 | 92% | 91% | 70% |
 | 10 | DIVB | 84 | 98% | 96% | 60% |
@@ -100,4 +100,4 @@ Close of 2026-12-11. Alpaca SIP daily prices, 3,139 instruments analysed. What t
 | 14 | DGRO | 83 | 93% | 86% | 70% |
 | 15 | TVAL | 82 | 85% | 93% | 70% |
 
-Run time 270s.
+Run time 204s.

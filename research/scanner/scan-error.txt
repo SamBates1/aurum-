@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/home/runner/work/aurum-/aurum-/scripts/run_scans.py", line 177, in <module>
+    main()
+  File "/home/runner/work/aurum-/aurum-/scripts/run_scans.py", line 141, in main
+    p = panels(sorted(union))
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/aurum-/aurum-/scripts/run_scans.py", line 39, in panels
+    bars = get_provider().daily_many(symbols, days=320)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/aurum-/aurum-/aurum/providers/alpaca.py", line 170, in daily_many
+    fetch(symbols[i : i + chunk])
+  File "/home/runner/work/aurum-/aurum-/aurum/providers/alpaca.py", line 139, in fetch
+    d = _get(
+        ^^^^^
+  File "/home/runner/work/aurum-/aurum-/aurum/providers/alpaca.py", line 55, in _get
+    raise AlpacaError(redact(f"cannot reach {url}: {getattr(e, 'reason', e)}")) from None
+aurum.providers.alpaca.AlpacaError: cannot reach https://data.alpaca.markets/v2/stocks/bars: timed out

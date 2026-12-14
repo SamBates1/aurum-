@@ -1,12 +1,12 @@
 {
-  "taken": "2026-12-07 04:37:05+00:00",
+  "taken": "2026-12-14 10:59:52+00:00",
   "source": "Alpaca asset list + SIP daily bars",
   "counts": {
-    "listed": 14446,
-    "eligible": 3961,
-    "stocks": 2692,
-    "etfs": 1269,
-    "commodity_etfs": 66
+    "listed": 14480,
+    "eligible": 3975,
+    "stocks": 2690,
+    "etfs": 1285,
+    "commodity_etfs": 68
   },
   "rules": {
     "min_price": 5.0,

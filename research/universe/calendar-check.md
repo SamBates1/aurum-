@@ -1,11 +1,9 @@
 # Calendar and currency check
 
-Pound/dollar: £1 = $1.2986 (Yahoo GBPUSD=X, 2026-12-07).
+Pound/dollar: £1 = $1.2889 (Yahoo GBPUSD=X, 2026-12-14).
 
 | Date | Event | Confirmed | Source |
 |---|---|---|---|
-| 2026-12-09 | Fed rate decision (2026-12-08 to 2026-12-09), with projections | yes | https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm |
-| 2026-12-14 | META goes ex-dividend | expected | Yahoo Finance |
 | 2027-01-27 | Fed rate decision (2027-01-26 to 2027-01-27) | expected | https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm |
 | 2027-01-27 | MSFT earnings | expected | Yahoo Finance (expected; can move) |
 | 2027-01-27 | META earnings | expected | Yahoo Finance (expected; can move) |

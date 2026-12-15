@@ -1,46 +1,46 @@
 {
  "scanner": "swing",
- "asof": "2026-12-11 00:00:00",
+ "asof": "2026-12-14 00:00:00",
  "stages": [
   [
    "1. validate",
-   3961,
+   3975,
    "eligible in the universe snapshot"
   ],
   [
    "2. filter: kind",
-   3895,
+   3907,
    "kinds: stock, etf"
   ],
   [
    "2. filter: price",
-   3612,
+   3605,
    "price at least $10"
   ],
   [
    "2. filter: volume",
-   2488,
+   2475,
    "at least $20M traded a day"
   ],
   [
    "2. filter: volatility band",
-   1976,
+   1989,
    "daily range 1% to 6%"
   ],
   [
    "3. analyse",
-   1952,
+   1965,
    "200+ days of history, signals computed"
   ],
   [
    "4. rank",
-   1952,
+   1965,
    "equal weights (untested)"
   ],
   [
    "5. risk check",
-   206,
-   "94 dropped: earnings within 8 weeks"
+   204,
+   "96 dropped: earnings within 8 weeks"
   ]
  ],
  "weights": {

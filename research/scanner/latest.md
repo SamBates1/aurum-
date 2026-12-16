@@ -100,4 +100,4 @@ Close of 2026-12-15. Alpaca SIP daily prices, 3,131 instruments analysed. What t
 | 14 | NOBL | 80 | 94% | 83% | 63% |
 | 15 | ICF | 80 | 92% | 81% | 65% |
 
-Run time 215s.
+Run time 226s.

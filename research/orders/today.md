@@ -1,14 +1,14 @@
-# Today: Alpaca paper account, close of 2026-12-15 (PAPER TRADING)
+# Today: Alpaca paper account, close of 2026-12-16 (PAPER TRADING)
 
 | | Value | Today | Since start | Same money in SPY | Ahead of / behind SPY |
 |---|---|---|---|---|---|
-| whole account | $94,747 | -$461 | -5.3% | $90,667 (-9.3%) | +4.1% |
-| long-term pot | $50,930 | +$3,743 | +1.9% | $45,333 (-9.3%) | +11.2% |
-| swing pot | $66,618 | +$19,355 | +33.2% | $45,333 (-9.3%) | +42.6% |
+| whole account | $94,671 | -$76 | -5.3% | $90,667 (-9.3%) | +4.0% |
+| long-term pot | $50,915 | -$16 | +1.8% | $45,333 (-9.3%) | +11.2% |
+| swing pot | $66,592 | -$26 | +33.2% | $45,333 (-9.3%) | +42.5% |
 
-SPY bought at the open on 2026-11-02, no costs. 29 trading days so far: far too few to say anything about skill (the account is a test of order handling, D-048).
+SPY bought at the open on 2026-11-02, no costs. 30 trading days so far: far too few to say anything about skill (the account is a test of order handling, D-048).
 
-**Bought and sold since the last close:** buy JTEK (swing) 4 at $84.74; buy GPGI (swing) 23 at $16.25; buy YELP (swing) 19 at $19.10; buy IEFA (swing) 4 at $91.92; buy HLT (swing) 1 at $366.28; buy VCEL (swing) 6 at $62.00; buy MAS (swing) 4 at $83.17; buy ALLE (swing) 2 at $187.16; buy ATAT (swing) 9 at $41.28; buy SHOP (swing) 2 at $162.24; buy SARO (swing) 13 at $29.09; buy PRCT (swing) 13 at $28.04; stop hit IBTA (swing) 6 at $52.08; buy CHKP (swing) 2 at $171.88; buy LZB (swing) 14 at $26.19; buy DLTR (swing) 2 at $148.57; buy GXO (swing) 6 at $56.99; buy SHO (swing) 28 at $13.20; stop hit PLMR (swing) 2 at $160.00; buy PSN (swing) 6 at $60.57; buy BBIO (swing) 4 at $90.37; buy FLUT (swing) 5 at $68.32; buy FWONA (swing) 3 at $110.06; buy LIVN (swing) 3 at $99.00; buy ALH (swing) 14 at $26.76; buy TNL (swing) 4 at $82.94; buy BOBS (swing) 19 at $19.66; buy LH (swing) 1 at $379.40; buy IPAR (swing) 2 at $137.97; buy VNT (swing) 8 at $43.91; buy TSN (swing) 6 at $63.02; stop hit PSN (swing) 6 at $59.57; buy ESI (swing) 12 at $30.73; buy PRG (swing) 8 at $45.12; buy STN (swing) 4 at $89.59; buy USFD (swing) 3 at $113.14; buy ENOV (swing) 13 at $28.34; buy TFX (swing) 2 at $167.51; buy SITE (swing) 3 at $117.00; target hit JTEK (swing) 4 at $86.72; buy ALRM (swing) 5 at $67.85; stop hit WWW (swing) 15 at $23.45; buy IOT (swing) 9 at $41.41; stop hit PGNY (swing) 10 at $35.71; stop hit MAS (swing) 4 at $81.56; stop hit ESI (swing) 12 at $30.07; stop hit IEFA (swing) 4 at $91.15; stop hit HAYW (swing) 22 at $15.87; stop hit PCOR (swing) 4 at $74.67; buy EW (swing) 3 at $106.39; stop hit RLJ (swing) 29 at $12.65; stop hit ALLE (swing) 2 at $182.81; stop hit APLE (swing) 19 at $19.31; stop hit KD (swing) 22 at $15.51; stop hit GXO (swing) 6 at $55.41; stop hit FLYW (swing) 16 at $22.01; stop hit VERX (swing) 21 at $16.88; stop hit KHC (swing) 15 at $24.18; stop hit VNT (swing) 8 at $42.28; stop hit LZB (swing) 14 at $24.08; stop hit ATAT (swing) 9 at $39.62; stop hit SHO (swing) 28 at $12.61; stop hit EXLS (swing) 8 at $42.88; stop hit YELP (swing) 19 at $17.75; stop hit RARE (swing) 19 at $18.16; stop hit SAIC (swing) 2 at $150.92; stop hit PAR (swing) 16 at $21.02; stop hit TNL (swing) 4 at $78.11; stop hit POOL (swing) 1 at $203.45; stop hit HLT (swing) 1 at $352.40
+**Bought and sold since the last close:** nothing.
 
 **Within 3% of their stop:** none.
 

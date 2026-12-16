@@ -43,9 +43,9 @@ Close of 2026-12-15. Alpaca SIP daily prices, 3,131 instruments analysed. What t
 | 2. filter: kind | 3,907 | kinds: stock, etf |
 | 2. filter: price | 3,605 | price at least $10 |
 | 2. filter: volume | 2,475 | at least $20M traded a day |
-| 2. filter: volatility band | 2,008 | daily range 1% to 6% |
-| 3. analyse | 1,984 | 200+ days of history, signals computed |
-| 4. rank | 1,984 | equal weights (untested) |
+| 2. filter: volatility band | 2,009 | daily range 1% to 6% |
+| 3. analyse | 1,985 | 200+ days of history, signals computed |
+| 4. rank | 1,985 | equal weights (untested) |
 | 5. risk check | 194 | 106 dropped: earnings within 8 weeks |
 
 **Live test (owner decision D-045):** ranked by trend_strength alone. This signal did NOT pass its test (EXP-051a); it is being tried with paper money to learn, not because it is proven.
@@ -100,4 +100,4 @@ Close of 2026-12-15. Alpaca SIP daily prices, 3,131 instruments analysed. What t
 | 14 | NOBL | 80 | 94% | 83% | 63% |
 | 15 | ICF | 80 | 92% | 81% | 65% |
 
-Run time 280s.
+Run time 215s.

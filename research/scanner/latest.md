@@ -100,4 +100,4 @@ Close of 2026-12-16. Alpaca SIP daily prices, 3,131 instruments analysed. What t
 | 14 | SDY | 81 | 92% | 87% | 65% |
 | 15 | DJD | 81 | 94% | 90% | 59% |
 
-Run time 222s.
+Run time 230s.

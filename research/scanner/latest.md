@@ -84,7 +84,7 @@ Close of 2026-12-17. Alpaca SIP daily prices, 3,131 instruments analysed. What t
 
 | # | Symbol | Score | trend | momentum | low_volatility |
 |---|---|---|---|---|---|
-| 1 | HDV | 87 | 95% | 95% | 70% |
+| 1 | HDV | 87 | 95% | 95% | 71% |
 | 2 | FELV | 85 | 92% | 93% | 69% |
 | 3 | LVHI | 85 | 88% | 92% | 73% |
 | 4 | SCHD | 84 | 94% | 96% | 64% |
@@ -100,4 +100,4 @@ Close of 2026-12-17. Alpaca SIP daily prices, 3,131 instruments analysed. What t
 | 14 | IMCV | 82 | 90% | 90% | 66% |
 | 15 | MGV | 82 | 89% | 90% | 67% |
 
-Run time 228s.
+Run time 241s.

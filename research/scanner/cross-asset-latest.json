@@ -1,6 +1,6 @@
 {
  "scanner": "cross-asset",
- "asof": "2026-12-17 00:00:00",
+ "asof": "2026-12-18 00:00:00",
  "stages": [
   [
    "1. validate",
@@ -24,17 +24,17 @@
   ],
   [
    "3. analyse",
-   1250,
+   1251,
    "252+ days of history, signals computed"
   ],
   [
    "4. rank",
-   1250,
+   1251,
    "equal weights (untested)"
   ],
   [
    "5. risk check",
-   1250,
+   1251,
    "portfolio checks added in phase 5"
   ]
  ],

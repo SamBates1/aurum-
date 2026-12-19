@@ -100,4 +100,4 @@ Close of 2026-12-18. Alpaca SIP daily prices, 3,131 instruments analysed. What t
 | 14 | MKTN | 82 | 93% | 76% | 76% |
 | 15 | MGV | 82 | 90% | 89% | 67% |
 
-Run time 209s.
+Run time 221s.

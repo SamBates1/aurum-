@@ -142,3 +142,7 @@ Newest at the bottom. Times are New York trading days.
 - 2026-12-15 [shadow] spy-gld-70-30-daily: BUY SPY $11.33 (0.0162 @ 701.15)
 - 2026-12-15 [shadow] spy-gld-70-30-daily: decided at the close: targets SPY 70%, GLD 30% (fills at the next official open)
 - 2026-12-16 [shadow] spy-gld-70-30-daily: decided at the close: targets SPY 70%, GLD 30% (fills at the next official open)
+- 2026-12-17 [shadow] spy-gld-70-30-risk-cap: decided at the close: targets SPY 47%, GLD 18% (fills at the next official open)
+- 2026-12-17 [shadow] spy-gld-70-30-daily: SELL SPY $20.21 (0.0287 @ 704.91)
+- 2026-12-17 [shadow] spy-gld-70-30-daily: BUY GLD $20.20 (0.0602 @ 335.74)
+- 2026-12-17 [shadow] spy-gld-70-30-daily: decided at the close: targets SPY 70%, GLD 30% (fills at the next official open)

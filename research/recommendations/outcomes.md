@@ -4,8 +4,8 @@ Return of the ticker over the next 1 / 5 / 20 / 60 trading days after a round-tr
 
 | | Days | Recommendations | Avg return | Avg vs SPY | Share positive |
 |---|---|---|---|---|---|
-| strategy holds | 1 | 62 | -0.27% | -0.11% | 42% |
-| strategy holds | 5 | 54 | -1.53% | -0.35% | 31% |
-| strategy holds | 20 | 26 | -5.09% | -0.96% | 0% |
+| strategy holds | 1 | 64 | -0.26% | -0.16% | 42% |
+| strategy holds | 5 | 56 | -1.45% | -0.44% | 32% |
+| strategy holds | 20 | 28 | -4.67% | -0.98% | 4% |
 
 Small samples are noise: judge only after many months.

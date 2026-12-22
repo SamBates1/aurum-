@@ -1,14 +1,14 @@
-# Today: Alpaca paper account, close of 2026-12-18 (PAPER TRADING)
+# Today: Alpaca paper account, close of 2026-12-21 (PAPER TRADING)
 
 | | Value | Today | Since start | Same money in SPY | Ahead of / behind SPY |
 |---|---|---|---|---|---|
-| whole account | $97,268 | +$550 | -2.7% | $96,091 (-3.9%) | +1.2% |
-| long-term pot | $50,945 | -$26 | +1.9% | $48,046 (-3.9%) | +5.8% |
-| swing pot | $67,622 | +$392 | +35.2% | $48,046 (-3.9%) | +39.2% |
+| whole account | $97,524 | +$256 | -2.5% | $96,631 (-3.4%) | +0.9% |
+| long-term pot | $50,929 | -$16 | +1.9% | $48,316 (-3.4%) | +5.2% |
+| swing pot | $67,803 | +$181 | +35.6% | $48,316 (-3.4%) | +39.0% |
 
-SPY bought at the open on 2026-11-02, no costs. 32 trading days so far: far too few to say anything about skill (the account is a test of order handling, D-048).
+SPY bought at the open on 2026-11-02, no costs. 33 trading days so far: far too few to say anything about skill (the account is a test of order handling, D-048).
 
-**Bought and sold since the last close:** stop hit HTHT (swing) 7 at $51.92; target hit IOT (swing) 9 at $44.03; target hit ZBRA (swing) 1 at $329.17
+**Bought and sold since the last close:** target hit SGRY (swing) 14 at $27.41; stop hit TBBB (swing) 5 at $63.79
 
 **Within 3% of their stop:** none.
 

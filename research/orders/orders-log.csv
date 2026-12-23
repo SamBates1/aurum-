@@ -1,6 +1,4 @@
 submitted_at,symbol,side,qty,type,order_class,limit_price,stop_price,time_in_force,status,filled_qty,filled_avg_price,filled_at,pot,client_order_id,id,parent_id
-2026-11-10T13:11:34.664331Z,RXO,sell,181,stop,oco,,26.23,gtc,canceled,0,,,swing,847dfaa8-53ca-4446-85d2-2801f1993957,61df984f-8b14-419f-a318-2967f7726915,a2bd362c-ee33-41d0-a709-9dd31c83f1a6
-2026-11-10T13:11:34.670112Z,RXO,sell,181,limit,oco,30.02,,gtc,canceled,0,,,swing,AUR-SW-c3984b84dde80543dd2f,a2bd362c-ee33-41d0-a709-9dd31c83f1a6,
 2026-11-10T13:11:37.981428Z,MANH,sell,20,stop,oco,,230.93,gtc,canceled,0,,,swing,f662c0ff-dbea-4980-85e9-0cc3e89d87d7,5c298943-cef0-409d-b220-8f8de3a36120,76b61b06-e23e-452a-89db-f2d7bbb50954
 2026-11-10T13:11:37.985783Z,MANH,sell,20,limit,oco,283.3,,gtc,canceled,0,,,swing,AUR-SW-be27b0eba68f3cacb69e,76b61b06-e23e-452a-89db-f2d7bbb50954,
 2026-11-10T13:12:27.934768Z,PSX,sell,17,limit,oco,324.43,,gtc,canceled,0,,,swing,AUR-SW-57fe37a3b5238701ae67,25477178-fdc2-4e01-8f71-1976f84d578d,
@@ -500,3 +498,4 @@ submitted_at,symbol,side,qty,type,order_class,limit_price,stop_price,time_in_for
 2026-12-21T20:48:21.901999Z,TBBB,sell,5,stop,bracket,,63.83,gtc,filled,5,63.794,2026-12-21T20:48:24.136661Z,swing,0ebe80e7-6d3e-4635-a71e-f980d2c85a7c,cef69ab2-1839-42ab-b35a-86f9941b7b39,69ea67f5-e905-4d6d-9fd9-1480b58f38d6
 2026-12-22T20:03:32.473802Z,XNCR,sell,9,stop,bracket,,36.52,gtc,filled,9,36.5,2026-12-22T20:03:33.080693Z,swing,788993df-2cf9-4ca2-9d8b-63b913314595,b12cd348-f0f9-423e-aff3-e28d7e37d96b,e4c63f31-74cd-4b6d-bd1c-ab630456a54b
 2026-12-22T20:37:33.711289Z,SITE,sell,3,stop,bracket,,109.16,gtc,filled,3,109.09,2026-12-22T20:37:35.899727Z,swing,6638c250-f319-4374-a645-777a9921b7bd,4491a352-3db8-4364-b24a-c7d73b2f7794,3cb91e5a-ec58-469e-a0f7-193919290ab1
+2026-12-23T09:00:49.043235Z,AGL,buy,6.4298,limit,,92.98,,day,new,0,,,long-term,AUR-LT-5c1bd9c8abbaadb047b4,f4a2f0b0-7845-437f-94a6-2f57a65ec9c9,

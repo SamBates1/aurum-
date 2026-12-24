@@ -100,4 +100,4 @@ Close of 2026-12-23. Alpaca SIP daily prices, 3,171 instruments analysed. What t
 | 14 | TVAL | 83 | 89% | 93% | 68% |
 | 15 | KNG | 83 | 93% | 85% | 71% |
 
-Run time 209s.
+Run time 166s.

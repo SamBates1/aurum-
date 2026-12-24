@@ -1,6 +1,6 @@
 # Scanner results
 
-Close of 2026-12-22. Alpaca SIP daily prices, 3,171 instruments analysed. What the rules rank highest, not advice; nothing places an order.
+Close of 2026-12-23. Alpaca SIP daily prices, 3,171 instruments analysed. What the rules rank highest, not advice; nothing places an order.
 
 ## Long-Term scanner (months to years)
 
@@ -20,20 +20,20 @@ Close of 2026-12-22. Alpaca SIP daily prices, 3,171 instruments analysed. What t
 | # | Symbol | Score | momentum |
 |---|---|---|---|
 | 1 | BWET | 100 | 100% |
-| 2 | SLS | 100 | 100% |
-| 3 | MRNA | 99 | 99% |
-| 4 | AGL | 99 | 99% |
-| 5 | ERAS | 99 | 99% |
-| 6 | KOD | 98 | 98% |
+| 2 | MRNA | 100 | 100% |
+| 3 | SLS | 99 | 99% |
+| 4 | BNAI | 99 | 99% |
+| 5 | AGL | 99 | 99% |
+| 6 | KRSA | 98 | 98% |
 | 7 | ETON | 98 | 98% |
-| 8 | KRSA | 98 | 98% |
+| 8 | ERAS | 98 | 98% |
 | 9 | CDNA | 97 | 97% |
-| 10 | TXG | 97 | 97% |
-| 11 | TWST | 97 | 97% |
-| 12 | SLN | 96 | 96% |
-| 13 | ATEX | 96 | 96% |
+| 10 | KOD | 97 | 97% |
+| 11 | TXG | 97 | 97% |
+| 12 | ATEX | 96 | 96% |
+| 13 | TWST | 96 | 96% |
 | 14 | ORKA | 96 | 96% |
-| 15 | ECO | 95 | 95% |
+| 15 | SLN | 95 | 95% |
 
 ## Swing scanner (1 to 8 weeks)
 
@@ -43,30 +43,30 @@ Close of 2026-12-22. Alpaca SIP daily prices, 3,171 instruments analysed. What t
 | 2. filter: kind | 3,967 | kinds: stock, etf |
 | 2. filter: price | 3,655 | price at least $10 |
 | 2. filter: volume | 2,513 | at least $20M traded a day |
-| 2. filter: volatility band | 2,092 | daily range 1% to 6% |
-| 3. analyse | 2,060 | 200+ days of history, signals computed |
-| 4. rank | 2,060 | equal weights (untested) |
-| 5. risk check | 172 | 128 dropped: earnings within 8 weeks |
+| 2. filter: volatility band | 2,130 | daily range 1% to 6% |
+| 3. analyse | 2,096 | 200+ days of history, signals computed |
+| 4. rank | 2,096 | equal weights (untested) |
+| 5. risk check | 148 | 152 dropped: earnings within 8 weeks |
 
 **Live test (owner decision D-045):** ranked by trend_strength alone. This signal did NOT pass its test (EXP-051a); it is being tried with paper money to learn, not because it is proven.
 
 | # | Symbol | Score | trend_strength |
 |---|---|---|---|
 | 1 | XERS | 100 | 100% |
-| 2 | UPBD | 99 | 99% |
-| 3 | GDYN | 98 | 98% |
-| 4 | VRDN | 97 | 97% |
-| 5 | SGRY | 96 | 96% |
+| 2 | VRDN | 99 | 99% |
+| 3 | UPBD | 98 | 98% |
+| 4 | GDYN | 97 | 97% |
+| 5 | SGRY | 97 | 97% |
 | 6 | PRCT | 94 | 94% |
-| 7 | CRTO | 93 | 93% |
+| 7 | ALKS | 93 | 93% |
 | 8 | VCEL | 92 | 92% |
-| 9 | CDNA | 92 | 92% |
-| 10 | TGLS | 90 | 90% |
-| 11 | BB | 90 | 90% |
-| 12 | ALKS | 89 | 89% |
-| 13 | FCN | 88 | 88% |
-| 14 | RSKD | 87 | 87% |
-| 15 | AXGN | 86 | 86% |
+| 9 | TGLS | 91 | 91% |
+| 10 | FCN | 89 | 89% |
+| 11 | AXGN | 88 | 88% |
+| 12 | BB | 86 | 86% |
+| 13 | RLAY | 83 | 83% |
+| 14 | PGNY | 83 | 83% |
+| 15 | GPGI | 82 | 82% |
 
 ## Cross-Asset scanner (months)
 
@@ -84,20 +84,20 @@ Close of 2026-12-22. Alpaca SIP daily prices, 3,171 instruments analysed. What t
 
 | # | Symbol | Score | trend | momentum | low_volatility |
 |---|---|---|---|---|---|
-| 1 | HDV | 88 | 96% | 96% | 71% |
-| 2 | UUP | 86 | 97% | 82% | 80% |
-| 3 | USDU | 86 | 96% | 76% | 86% |
-| 4 | LVHI | 86 | 92% | 92% | 73% |
-| 5 | FELV | 85 | 94% | 94% | 69% |
-| 6 | MKTN | 85 | 93% | 87% | 76% |
-| 7 | IWD | 85 | 93% | 94% | 68% |
-| 8 | CLOI | 85 | 86% | 70% | 98% |
-| 9 | VONV | 85 | 93% | 94% | 68% |
-| 10 | IWX | 85 | 94% | 94% | 66% |
-| 11 | SCHD | 85 | 95% | 96% | 63% |
-| 12 | DIVB | 84 | 98% | 96% | 59% |
-| 13 | CLOA | 84 | 86% | 70% | 98% |
-| 14 | JAAA | 84 | 85% | 69% | 99% |
-| 15 | PAAA | 84 | 85% | 69% | 99% |
+| 1 | HDV | 87 | 96% | 95% | 70% |
+| 2 | LVHI | 86 | 93% | 92% | 73% |
+| 3 | FELV | 85 | 94% | 94% | 69% |
+| 4 | IWD | 85 | 93% | 93% | 68% |
+| 5 | IWX | 85 | 94% | 94% | 66% |
+| 6 | VONV | 85 | 93% | 93% | 68% |
+| 7 | UUP | 85 | 96% | 77% | 80% |
+| 8 | SCHD | 85 | 95% | 95% | 63% |
+| 9 | IUS | 84 | 93% | 93% | 67% |
+| 10 | DIVB | 84 | 97% | 96% | 60% |
+| 11 | USDU | 84 | 96% | 70% | 86% |
+| 12 | SDY | 84 | 93% | 90% | 68% |
+| 13 | MKTN | 84 | 93% | 82% | 76% |
+| 14 | TVAL | 83 | 89% | 93% | 68% |
+| 15 | KNG | 83 | 93% | 85% | 71% |
 
-Run time 158s.
+Run time 209s.

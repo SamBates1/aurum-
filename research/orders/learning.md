@@ -1,6 +1,6 @@
 # What the swing trades say so far (PAPER TRADING, D-051)
 
-2026-12-23: **105 closed trades** of the 400 needed to tell a 1%-a-trade edge from luck (26%). Results are per trade, after Alpaca's fills; costs are not modelled.
+2026-12-24: **105 closed trades** of the 400 needed to tell a 1%-a-trade edge from luck (26%). Results are per trade, after Alpaca's fills; costs are not modelled.
 
 | | Trades | Win rate | Average return | t | Average excess over the S&P | Average R | P&L |
 |---|---|---|---|---|---|---|---|

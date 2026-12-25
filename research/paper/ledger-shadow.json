@@ -1,19 +1,19 @@
 {
-  "cash": 2340.639788877873,
+  "cash": 1009.8525791955929,
   "positions": {
     "GLD": {
       "qty": 6.331590649938239,
       "entry_price": 361.4540100097656,
       "entry_fee": 0.6865736490481544,
-      "last_price": 331.30999755859375,
+      "last_price": 332.44000244140625,
       "stop": 0.0,
       "opened": "2026-10-30T22:55:53"
     },
     "SPY": {
-      "qty": 7.005685402306561,
-      "entry_price": 752.5491943539635,
-      "entry_fee": 1.0544245810806252,
-      "last_price": 734.4400024414062,
+      "qty": 8.811937084694733,
+      "entry_price": 749.2840617680198,
+      "entry_fee": 1.3205288021728627,
+      "last_price": 740.22998046875,
       "stop": 0.0,
       "opened": "2026-10-30T22:55:53"
     }
@@ -108,6 +108,16 @@
       "fee": 0.1382,
       "pnl": null,
       "reason": "spy-gld-70-30-risk-cap rebalance 46% -> 54% (decided 2026-12-22)"
+    },
+    {
+      "time": "2026-12-24 (official open)",
+      "ticker": "SPY",
+      "side": "BUY",
+      "qty": 1.806252,
+      "price": 736.62,
+      "fee": 0.2661,
+      "pnl": null,
+      "reason": "spy-gld-70-30-risk-cap rebalance 54% -> 68% (decided 2026-12-23)"
     }
   ],
   "history": [
@@ -266,25 +276,29 @@
     {
       "time": "2026-12-23",
       "equity": 9583.61
+    },
+    {
+      "time": "2026-12-24",
+      "equity": 9637.59
     }
   ],
   "stopped_out": {},
-  "fees": 3.377198320874968,
+  "fees": 3.6433025419672056,
   "realised_pnl": -96.91747732835937,
   "spec_hash": "6cd979072a5f",
   "strategy_id": "spy-gld-70-30-risk-cap",
   "role": "shadow",
   "pending": {
-    "decided": "2026-12-23",
+    "decided": "2026-12-24",
     "targets": {
-      "SPY": 0.6755040431352505,
-      "GLD": 0.23260920728349832
+      "SPY": 0.675055655074346,
+      "GLD": 0.24527860400263596
     },
     "signals": []
   },
-  "last_decided": "2026-12-23",
+  "last_decided": "2026-12-24",
   "peak_equity": 10169.264017146052,
-  "last_processed": "2026-12-23",
+  "last_processed": "2026-12-24",
   "started": "2026-10-29",
   "orders_by_day": {
     "2026-10-30": {
@@ -311,7 +325,10 @@
     },
     "2026-12-23": {
       "SPY": "BUY 46%->54%"
+    },
+    "2026-12-24": {
+      "SPY": "BUY 54%->68%"
     }
   },
-  "last_executed": "2026-12-24T02:46:33"
+  "last_executed": "2026-12-25T02:40:06"
 }

@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-24",
- "created": "2026-12-25 11:40:31+00:00",
+ "created": "2026-12-26 02:45:16+00:00",
  "notes": [
   "long-term: value $1,680,704,353,084, cash $49,694, 2 positions, 1 proposals (live-test)",
   "ACTION NEEDED: PSX has no working stop at Alpaca and its original stop is not on record. Set a stop for it by hand in Alpaca.",

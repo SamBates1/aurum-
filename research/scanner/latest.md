@@ -100,4 +100,4 @@ Close of 2026-12-24. Alpaca SIP daily prices, 3,171 instruments analysed. What t
 | 14 | USDU | 83 | 94% | 72% | 85% |
 | 15 | ICF | 83 | 94% | 87% | 69% |
 
-Run time 163s.
+Run time 201s.

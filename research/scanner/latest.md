@@ -100,4 +100,4 @@ Close of 2026-12-28. Alpaca SIP daily prices, 3,128 instruments analysed. What t
 | 14 | IMCV | 84 | 93% | 92% | 66% |
 | 15 | TVAL | 83 | 89% | 93% | 68% |
 
-Run time 232s.
+Run time 158s.

@@ -492,3 +492,9 @@
 {"time": "2026-12-15 16:21:07.805775+00:00", "event": "cancel", "id": "f0a36c80-9e83-4b1d-8751-c4da9231b5ba"}
 {"time": "2026-12-23 03:04:28.949879+00:00", "event": "check", "client_order_id": "AUR-LT-5c1bd9c8abbaadb047b4", "symbol": "AGL", "side": "buy", "qty": 6.4298, "ok": true, "reasons": []}
 {"time": "2026-12-23 03:04:29.151140+00:00", "event": "submitted", "client_order_id": "AUR-LT-5c1bd9c8abbaadb047b4", "id": "f4a2f0b0-7845-437f-94a6-2f57a65ec9c9", "status": "accepted"}
+{"time": "2026-12-29 12:43:15.329725+00:00", "event": "check", "client_order_id": "AUR-SW-c46aa3a6ce4ac988a7dc", "symbol": "GDYN", "side": "sell", "qty": 268.0, "ok": true, "reasons": []}
+{"time": "2026-12-29 12:43:15.401681+00:00", "event": "cancel", "id": "82a6e8fe-dace-4145-961e-5709b1e15650"}
+{"time": "2026-12-29 12:43:15.760258+00:00", "event": "submitted", "client_order_id": "AUR-SW-c46aa3a6ce4ac988a7dc", "id": "a417694f-8134-45be-ba7d-89c2de046dac", "status": "pending_new"}
+{"time": "2026-12-29 12:43:15.933251+00:00", "event": "check", "client_order_id": "AUR-SW-81d92d5b4243477d2ac6", "symbol": "CDNA", "side": "sell", "qty": 42.0, "ok": true, "reasons": []}
+{"time": "2026-12-29 12:43:16.007728+00:00", "event": "cancel", "id": "90692c7b-c7aa-4ab9-9981-db7135113e96"}
+{"time": "2026-12-29 12:43:16.060811+00:00", "event": "submitted", "client_order_id": "AUR-SW-81d92d5b4243477d2ac6", "id": "e9072a87-ba3b-4291-9ef6-f5bd2f25ab8c", "status": "pending_new"}

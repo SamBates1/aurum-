@@ -1,6 +1,6 @@
 # Scanner results
 
-Close of 2026-12-28. Alpaca SIP daily prices, 3,128 instruments analysed. What the rules rank highest, not advice; nothing places an order.
+Close of 2026-12-29. Alpaca SIP daily prices, 3,128 instruments analysed. What the rules rank highest, not advice; nothing places an order.
 
 ## Long-Term scanner (months to years)
 
@@ -21,19 +21,19 @@ Close of 2026-12-28. Alpaca SIP daily prices, 3,128 instruments analysed. What t
 |---|---|---|---|
 | 1 | BWET | 100 | 100% |
 | 2 | MRNA | 100 | 100% |
-| 3 | AGL | 99 | 99% |
-| 4 | ERAS | 99 | 99% |
-| 5 | SLS | 99 | 99% |
+| 3 | ERAS | 99 | 99% |
+| 4 | SLS | 99 | 99% |
+| 5 | AGL | 99 | 99% |
 | 6 | KRSA | 98 | 98% |
-| 7 | CDNA | 98 | 98% |
-| 8 | ETON | 98 | 98% |
-| 9 | KOD | 97 | 97% |
-| 10 | ATEX | 97 | 97% |
-| 11 | TXG | 97 | 97% |
-| 12 | ORKA | 96 | 96% |
+| 7 | ETON | 98 | 98% |
+| 8 | CDNA | 98 | 98% |
+| 9 | ATEX | 97 | 97% |
+| 10 | KOD | 97 | 97% |
+| 11 | ORKA | 97 | 97% |
+| 12 | TXG | 96 | 96% |
 | 13 | TWST | 96 | 96% |
-| 14 | ECO | 96 | 96% |
-| 15 | SYRE | 95 | 95% |
+| 14 | SYRE | 96 | 96% |
+| 15 | ELVN | 95 | 95% |
 
 ## Swing scanner (1 to 8 weeks)
 
@@ -44,29 +44,29 @@ Close of 2026-12-28. Alpaca SIP daily prices, 3,128 instruments analysed. What t
 | 2. filter: price | 3,627 | price at least $10 |
 | 2. filter: volume | 2,488 | at least $20M traded a day |
 | 2. filter: volatility band | 2,154 | daily range 1% to 6% |
-| 3. analyse | 2,124 | 200+ days of history, signals computed |
-| 4. rank | 2,124 | equal weights (untested) |
-| 5. risk check | 130 | 170 dropped: earnings within 8 weeks |
+| 3. analyse | 2,123 | 200+ days of history, signals computed |
+| 4. rank | 2,123 | equal weights (untested) |
+| 5. risk check | 123 | 177 dropped: earnings within 8 weeks |
 
 **Live test (owner decision D-045):** ranked by trend_strength alone. This signal did NOT pass its test (EXP-051a); it is being tried with paper money to learn, not because it is proven.
 
 | # | Symbol | Score | trend_strength |
 |---|---|---|---|
-| 1 | XERS | 99 | 99% |
-| 2 | GDYN | 98 | 98% |
-| 3 | VRDN | 97 | 97% |
-| 4 | SGRY | 96 | 96% |
-| 5 | PRCT | 94 | 94% |
-| 6 | ALKS | 92 | 92% |
-| 7 | CARS | 90 | 90% |
-| 8 | TGLS | 89 | 89% |
-| 9 | FCN | 87 | 87% |
-| 10 | AXGN | 86 | 86% |
-| 11 | VCEL | 85 | 85% |
-| 12 | S | 84 | 84% |
-| 13 | PGNY | 82 | 82% |
-| 14 | BB | 80 | 80% |
-| 15 | PRG | 77 | 77% |
+| 1 | SLGL | 100 | 100% |
+| 2 | NTSK | 99 | 99% |
+| 3 | XERS | 98 | 98% |
+| 4 | GDYN | 97 | 97% |
+| 5 | VRDN | 96 | 96% |
+| 6 | SGRY | 96 | 96% |
+| 7 | PRCT | 90 | 90% |
+| 8 | ALKS | 89 | 89% |
+| 9 | CARS | 88 | 88% |
+| 10 | TGLS | 86 | 86% |
+| 11 | S | 85 | 85% |
+| 12 | PGNY | 84 | 84% |
+| 13 | FCN | 83 | 83% |
+| 14 | VCEL | 82 | 82% |
+| 15 | PRG | 79 | 79% |
 
 ## Cross-Asset scanner (months)
 
@@ -85,19 +85,19 @@ Close of 2026-12-28. Alpaca SIP daily prices, 3,128 instruments analysed. What t
 | # | Symbol | Score | trend | momentum | low_volatility |
 |---|---|---|---|---|---|
 | 1 | HDV | 88 | 97% | 96% | 70% |
-| 2 | LVHI | 86 | 92% | 92% | 73% |
+| 2 | LVHI | 86 | 93% | 92% | 73% |
 | 3 | FELV | 86 | 94% | 94% | 69% |
 | 4 | SCHD | 85 | 96% | 96% | 63% |
-| 5 | IWX | 85 | 95% | 94% | 66% |
-| 6 | VONV | 85 | 94% | 94% | 67% |
-| 7 | IWD | 85 | 93% | 94% | 68% |
+| 5 | IWD | 85 | 94% | 94% | 68% |
+| 6 | VONV | 85 | 94% | 94% | 68% |
+| 7 | IWX | 85 | 95% | 94% | 66% |
 | 8 | DIVB | 84 | 98% | 97% | 59% |
-| 9 | IUS | 84 | 93% | 93% | 66% |
-| 10 | UUP | 84 | 96% | 77% | 79% |
-| 11 | SDY | 84 | 94% | 92% | 67% |
-| 12 | FDV | 84 | 91% | 94% | 66% |
-| 13 | KNG | 84 | 94% | 86% | 71% |
-| 14 | IMCV | 84 | 93% | 92% | 66% |
-| 15 | TVAL | 83 | 89% | 93% | 68% |
+| 9 | IUS | 84 | 93% | 93% | 67% |
+| 10 | FDV | 84 | 92% | 94% | 66% |
+| 11 | SDY | 84 | 94% | 91% | 67% |
+| 12 | KNG | 83 | 94% | 86% | 70% |
+| 13 | TVAL | 83 | 89% | 93% | 68% |
+| 14 | IMCV | 83 | 93% | 91% | 66% |
+| 15 | UUP | 83 | 97% | 74% | 79% |
 
-Run time 158s.
+Run time 268s.

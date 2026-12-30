@@ -46,7 +46,7 @@ Close of 2026-12-29. Alpaca SIP daily prices, 3,128 instruments analysed. What t
 | 2. filter: volatility band | 2,154 | daily range 1% to 6% |
 | 3. analyse | 2,123 | 200+ days of history, signals computed |
 | 4. rank | 2,123 | equal weights (untested) |
-| 5. risk check | 123 | 177 dropped: earnings within 8 weeks |
+| 5. risk check | 116 | 184 dropped: earnings within 8 weeks |
 
 **Live test (owner decision D-045):** ranked by trend_strength alone. This signal did NOT pass its test (EXP-051a); it is being tried with paper money to learn, not because it is proven.
 
@@ -88,16 +88,16 @@ Close of 2026-12-29. Alpaca SIP daily prices, 3,128 instruments analysed. What t
 | 2 | LVHI | 86 | 93% | 92% | 73% |
 | 3 | FELV | 86 | 94% | 94% | 69% |
 | 4 | SCHD | 85 | 96% | 96% | 63% |
-| 5 | IWD | 85 | 94% | 94% | 68% |
-| 6 | VONV | 85 | 94% | 94% | 68% |
+| 5 | VONV | 85 | 94% | 94% | 68% |
+| 6 | IWD | 85 | 94% | 94% | 68% |
 | 7 | IWX | 85 | 95% | 94% | 66% |
 | 8 | DIVB | 84 | 98% | 97% | 59% |
 | 9 | IUS | 84 | 93% | 93% | 67% |
 | 10 | FDV | 84 | 92% | 94% | 66% |
 | 11 | SDY | 84 | 94% | 91% | 67% |
-| 12 | KNG | 83 | 94% | 86% | 70% |
-| 13 | TVAL | 83 | 89% | 93% | 68% |
+| 12 | TVAL | 83 | 89% | 93% | 68% |
+| 13 | KNG | 83 | 94% | 86% | 70% |
 | 14 | IMCV | 83 | 93% | 91% | 66% |
-| 15 | UUP | 83 | 97% | 74% | 79% |
+| 15 | FTA | 83 | 89% | 92% | 68% |
 
-Run time 268s.
+Run time 180s.

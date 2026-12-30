@@ -5,7 +5,7 @@
       "qty": 8.667794822898678,
       "entry_price": 357.92156391813904,
       "entry_fee": 0.9307172036200335,
-      "last_price": 329.0199890136719,
+      "last_price": 324.239990234375,
       "stop": 0.0,
       "opened": "2026-10-30T22:55:53"
     },
@@ -13,7 +13,7 @@
       "qty": 9.03346816768357,
       "entry_price": 759.6879255427295,
       "entry_fee": 1.3725233385527629,
-      "last_price": 738.5800170898438,
+      "last_price": 736.27001953125,
       "stop": 0.0,
       "opened": "2026-10-30T22:55:53"
     }
@@ -904,6 +904,10 @@
     {
       "time": "2026-12-28",
       "equity": 9523.82
+    },
+    {
+      "time": "2026-12-29",
+      "equity": 9461.52
     }
   ],
   "stopped_out": {},
@@ -913,16 +917,16 @@
   "strategy_id": "spy-gld-70-30-daily",
   "role": "shadow",
   "pending": {
-    "decided": "2026-12-28",
+    "decided": "2026-12-29",
     "targets": {
       "SPY": 0.7,
       "GLD": 0.3
     },
     "signals": []
   },
-  "last_decided": "2026-12-28",
+  "last_decided": "2026-12-29",
   "peak_equity": 10168.191332483366,
-  "last_processed": "2026-12-28",
+  "last_processed": "2026-12-29",
   "started": "2026-10-29",
   "orders_by_day": {
     "2026-12-11": {
@@ -966,5 +970,5 @@
       "GLD": "BUY 30%->30%"
     }
   },
-  "last_executed": "2026-12-29T04:15:35"
+  "last_executed": "2026-12-30T02:48:50"
 }

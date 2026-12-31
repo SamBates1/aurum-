@@ -154,7 +154,7 @@ submitted_at,symbol,side,qty,type,order_class,limit_price,stop_price,time_in_for
 2026-12-08T08:02:44.147024Z,ADMA,sell,29,stop,bracket,,12,gtc,held,0,,,swing,48cee6cc-c668-48b2-a68f-4fc3f958c76b,41083106-5551-45f6-9f46-04ddd7cfa7cc,a1aed7b8-2352-4cf0-a6bb-e717e5e2ef43
 2026-12-08T08:02:45.331286Z,INSM,sell,2,stop,bracket,,159.55,gtc,held,0,,,swing,528c36bb-733a-4c75-be29-6be8d21acb50,6d0e21f6-b779-4cc7-97ce-c3bf2b91a81a,8257c969-b914-4622-b422-0efd3ad9842e
 2026-12-08T08:02:47.755393Z,AXGN,sell,6,stop,bracket,,58.82,gtc,held,0,,,swing,41030f31-eea4-4b14-8651-a45132d15311,1362495c-1880-41a9-aefd-234a372e6c54,1c51cd10-b6cf-487d-a8ec-4dce6ed76b8e
-2026-12-08T08:02:54.925956Z,S,sell,12,stop,bracket,,28.5,gtc,held,0,,,swing,74756cc8-c997-44fd-a69f-0e2bce2b5c5f,4a5581a4-e31c-4751-9d47-bdb850704e8a,acf63654-365c-4db6-af06-e8f7d2b831f8
+2026-12-08T08:02:54.925956Z,S,sell,12,stop,bracket,,28.5,gtc,canceled,0,,,swing,74756cc8-c997-44fd-a69f-0e2bce2b5c5f,4a5581a4-e31c-4751-9d47-bdb850704e8a,acf63654-365c-4db6-af06-e8f7d2b831f8
 2026-12-08T08:02:57.366247Z,ICLR,sell,1,stop,bracket,,193.42,gtc,held,0,,,swing,96640d3b-4f7c-430b-a70c-96e884ff2e58,c3e7516b-200d-4493-8f62-540e33c46021,48480a48-c045-4341-82a4-9da6dc60d222
 2026-12-08T09:01:24.268583Z,VERX,buy,20,limit,bracket,18.89,,gtc,filled,20,18.577,2026-12-08T14:33:13.535565Z,swing,AUR-SW-0cdb4384369391a5089a,fa43d0fa-2ed5-4c85-9956-49ef2d782fa8,
 2026-12-08T09:01:24.272418Z,S,buy,12,limit,bracket,32.69,,gtc,filled,12,32.555,2026-12-08T14:33:14.510434Z,swing,AUR-SW-8e6c11f1d3867cab915f,acf63654-365c-4db6-af06-e8f7d2b831f8,
@@ -183,7 +183,7 @@ submitted_at,symbol,side,qty,type,order_class,limit_price,stop_price,time_in_for
 2026-12-08T14:32:25.622206Z,ADMA,sell,29,limit,bracket,15.45,,gtc,new,0,,,swing,c0e9f226-b23f-4a00-8a6a-25053bed9d0c,e98fafb5-1082-47ef-8155-03846ddc4c4f,a1aed7b8-2352-4cf0-a6bb-e717e5e2ef43
 2026-12-08T14:33:11.416527Z,XENE,sell,9,limit,bracket,43.98,,gtc,canceled,0,,,swing,3bd69ff1-0787-43ac-a695-886064f976e7,7845f67d-c02d-4c82-b2c9-725749e957b3,5e629b1b-fa91-49d9-915f-b300e70f094f
 2026-12-08T14:33:13.633656Z,VERX,sell,20,limit,bracket,19.56,,gtc,canceled,0,,,swing,1bd45f6c-e459-421b-9db6-debe614e5924,a7b83bec-175f-4e7c-936f-8afa2e4f1331,fa43d0fa-2ed5-4c85-9956-49ef2d782fa8
-2026-12-08T14:33:14.51846Z,S,sell,12,limit,bracket,39.66,,gtc,new,0,,,swing,d7b07a88-d4cd-4469-9f10-7dade126148c,65891c46-6537-4eb1-ba37-1e9dbc94fb23,acf63654-365c-4db6-af06-e8f7d2b831f8
+2026-12-08T14:33:14.51846Z,S,sell,12,limit,bracket,39.66,,gtc,filled,12,39.67,2026-12-30T14:46:18.913921Z,swing,d7b07a88-d4cd-4469-9f10-7dade126148c,65891c46-6537-4eb1-ba37-1e9dbc94fb23,acf63654-365c-4db6-af06-e8f7d2b831f8
 2026-12-08T14:33:16.421792Z,VGK,sell,4,limit,bracket,87.75,,gtc,canceled,0,,,swing,f75370fe-8f05-4da2-8a25-7c7759d366ba,d0f6e590-8d76-4e11-a93d-39507ed860a8,df21df17-b53f-4458-b265-4f8055d6c978
 2026-12-08T14:33:25.681438Z,INSM,sell,2,limit,bracket,192.42,,gtc,new,0,,,swing,e0dff000-9929-4672-8ae5-d936eafe1af0,ca3d9b87-01e0-4a39-b9f1-4cbc663a1bb8,8257c969-b914-4622-b422-0efd3ad9842e
 2026-12-08T14:33:33.092641Z,VERX,sell,20,stop,bracket,,18.27,gtc,filled,20,18.06,2026-12-08T14:34:05.573232Z,swing,10966ee6-db6a-4c51-b0de-10094ddaa74f,297c2923-74d5-4375-9f63-cf0d9ad1e1be,fa43d0fa-2ed5-4c85-9956-49ef2d782fa8
@@ -201,7 +201,7 @@ submitted_at,symbol,side,qty,type,order_class,limit_price,stop_price,time_in_for
 2026-12-08T14:44:00.29268Z,VGK,sell,4,stop,bracket,,86.41,gtc,filled,4,86.4,2026-12-08T14:44:00.959098Z,swing,406c8091-cfe8-4c4c-be23-bebd3c746f7f,1d54f810-7825-439a-92b1-358dd92cc2ec,df21df17-b53f-4458-b265-4f8055d6c978
 2026-12-08T20:55:42.728349Z,PNW,sell,3,stop,bracket,,101.31,gtc,filled,3,101.36,2026-12-08T20:55:47.691318Z,swing,79163564-6b02-4400-8ddd-b40091836e39,bd392fd8-1293-4bdc-b73b-346b1fd76b31,c28eebf1-9d63-435f-a4ea-b725aeac5136
 2026-12-09T07:20:42.399813Z,APPN,sell,6,stop,bracket,,50.51,gtc,held,0,,,swing,7563bdb7-b702-4537-a738-e89b4473354d,db8a6bca-b39a-483e-abcf-589704b6d2d6,7d3bb351-1adc-41de-83a6-6a7810dd73f9
-2026-12-09T07:20:43.725791Z,ATEN,sell,9,stop,bracket,,35.72,gtc,held,0,,,swing,4f92bed0-51c2-46e1-96ad-ecd9718753fa,3c36b6f7-ce14-42b2-8195-7ec03b700e91,4180957c-dc52-4576-9731-7c09be6979a5
+2026-12-09T07:20:43.725791Z,ATEN,sell,9,stop,bracket,,35.72,gtc,canceled,0,,,swing,4f92bed0-51c2-46e1-96ad-ecd9718753fa,3c36b6f7-ce14-42b2-8195-7ec03b700e91,4180957c-dc52-4576-9731-7c09be6979a5
 2026-12-09T07:20:45.022808Z,LIND,sell,9,stop,bracket,,37.16,gtc,held,0,,,swing,a3cedc13-ad70-4a7e-af20-3c1056b9e559,3bd926af-062d-4a5f-90b5-5df5e194278a,7ab88a42-0491-4ab6-8d88-888b35ea55c9
 2026-12-09T07:20:46.355828Z,RBLX,sell,5,stop,bracket,,60.54,gtc,held,0,,,swing,a80e896d-b602-4e2e-a8fd-14fe0ab16429,d19f3617-c948-47ff-82a8-ef4b962645e5,3f6e1464-4456-4a2f-9be9-9c80aed8fcab
 2026-12-09T09:01:06.872951Z,VERX,buy,21,limit,bracket,18.62,,gtc,filled,21,18.336667,2026-12-09T14:32:34.048334Z,swing,AUR-SW-b1f8b67e4c3716b9eabf,d5351653-9330-4f81-ae6f-c611ce5d40e3,
@@ -213,7 +213,7 @@ submitted_at,symbol,side,qty,type,order_class,limit_price,stop_price,time_in_for
 2026-12-09T09:01:07.345487Z,GMAB,sell,58,market,,,,day,filled,58,57.039655,2026-12-09T14:33:04.159821Z,swing,AUR-SW-ab09968821b4d2c5afe9,891a6069-10db-4a67-ad74-b358c786afbd,
 2026-12-09T09:01:07.349033Z,FIGS,sell,145,market,,,,day,filled,145,21.99,2026-12-09T14:32:58.858184Z,swing,AUR-SW-5b11b7e3fe6d2428b898,28180ec9-4900-49ad-8ecb-053916c154f9,
 2026-12-09T09:01:07.352963Z,KVYO,buy,16,limit,bracket,24.14,,gtc,filled,16,23.774375,2026-12-09T14:31:45.243318Z,swing,AUR-SW-7bd1b22ac481f329b40d,a546c816-53e9-45f5-94e8-bfa71d61392c,
-2026-12-09T14:30:36.686937Z,ATEN,sell,9,limit,bracket,49.23,,gtc,new,0,,,swing,19e9e09f-7029-4544-a742-3166fd3ee073,9e2e56a5-a887-4815-ba2a-ffbeab3e5c22,4180957c-dc52-4576-9731-7c09be6979a5
+2026-12-09T14:30:36.686937Z,ATEN,sell,9,limit,bracket,49.23,,gtc,filled,9,49.24,2026-12-30T14:38:31.346775Z,swing,19e9e09f-7029-4544-a742-3166fd3ee073,9e2e56a5-a887-4815-ba2a-ffbeab3e5c22,4180957c-dc52-4576-9731-7c09be6979a5
 2026-12-09T14:30:49.922543Z,TBBB,sell,5,stop,bracket,,63.82,gtc,filled,5,64,2026-12-09T14:32:43.40806Z,swing,7c47cc40-7c24-4fec-9377-ebea951a1ce0,4e2696fd-39f9-44c0-a21e-0e14ddd01f9d,4b7e6d69-a22c-4c24-add8-55e1e9270ccc
 2026-12-09T14:31:35.941756Z,MLPX,sell,5,limit,bracket,77.92,,gtc,canceled,0,,,swing,d186414d-0681-457f-84ca-ab037f10dc4c,1aa6c034-0161-4dc3-a378-8f97e433c774,6dc94614-1f80-4f58-abb3-c67cc1013b04
 2026-12-09T14:31:45.264643Z,KVYO,sell,16,limit,bracket,26.09,,gtc,canceled,0,,,swing,ee778b79-c2c7-41b8-8a05-fbd82e1d9767,448e925f-7659-40d1-97c6-ac18a3ad91a8,a546c816-53e9-45f5-94e8-bfa71d61392c
@@ -289,7 +289,7 @@ submitted_at,symbol,side,qty,type,order_class,limit_price,stop_price,time_in_for
 2026-12-10T20:54:43.118294Z,ENOV,sell,13,stop,bracket,,25.94,gtc,filled,13,25.94,2026-12-10T20:54:45.877282Z,swing,3c47d7fd-d061-4de9-845d-fb9cd43087ed,bf005a68-6c67-43af-8907-00c91de010cb,7bd3d938-b92f-42a7-983e-547385e1ca90
 2026-12-11T11:54:36.379722Z,SGRY,sell,14,stop,bracket,,25.04,gtc,canceled,0,,,swing,ced4f9b3-f0c4-423a-a102-7d71b534608f,9fe33e86-ed9a-4d09-a68b-aa1f87175e25,92f0ae68-c156-4f5e-920f-d6dcfa7cdf92
 2026-12-11T11:54:36.385252Z,SGRY,buy,14,limit,bracket,25.93,,gtc,filled,14,25.8,2026-12-11T14:34:34.480304Z,swing,AUR-SW-1c384b86eccf7b4443f3,92f0ae68-c156-4f5e-920f-d6dcfa7cdf92,
-2026-12-11T11:54:36.490923Z,AVPT,sell,21,stop,bracket,,15.91,gtc,held,0,,,swing,760b92fa-4063-4f83-9bd7-21647a315b3a,6eac4026-56ea-4c55-af8d-5c584b64e67a,f5e63707-5c74-43bc-838a-d857d386cf8d
+2026-12-11T11:54:36.490923Z,AVPT,sell,21,stop,bracket,,15.91,gtc,canceled,0,,,swing,760b92fa-4063-4f83-9bd7-21647a315b3a,6eac4026-56ea-4c55-af8d-5c584b64e67a,f5e63707-5c74-43bc-838a-d857d386cf8d
 2026-12-11T11:54:36.501215Z,AVPT,buy,21,limit,bracket,17.54,,gtc,filled,21,17.229048,2026-12-11T14:35:19.512996Z,swing,AUR-SW-0bfada30835d8b8cf369,f5e63707-5c74-43bc-838a-d857d386cf8d,
 2026-12-11T11:54:36.620411Z,RARE,buy,19,limit,bracket,19.2,,gtc,filled,19,19.14,2026-12-11T14:34:22.338695Z,swing,AUR-SW-1184b74e7e329a26f730,ea43e7b8-cfef-49a1-98e9-d6f36d1369c9,
 2026-12-11T11:54:36.714587Z,KNSA,sell,3,stop,bracket,,91.9,gtc,held,0,,,swing,0b1c46c0-98ef-4fa9-9490-cf2a27547f3a,a25e05ee-fcd2-4751-9653-f6cd87072c3e,2de5970b-60d0-41ca-9694-63c0411e846c
@@ -329,7 +329,7 @@ submitted_at,symbol,side,qty,type,order_class,limit_price,stop_price,time_in_for
 2026-12-11T14:34:22.344853Z,RARE,sell,19,limit,bracket,20.56,,gtc,canceled,0,,,swing,888b7cca-6c07-45c3-841f-20e19903fad2,b3408c5d-a9c3-4473-97cd-beeb3e04330b,ea43e7b8-cfef-49a1-98e9-d6f36d1369c9
 2026-12-11T14:34:34.489246Z,SGRY,sell,14,limit,bracket,27.4,,gtc,filled,14,27.41,2026-12-21T15:43:21.462896Z,swing,a37dc6fb-5e92-4a57-ab0e-fb78b2653351,15509d24-9b8c-47f9-884e-d73a6554a1b3,92f0ae68-c156-4f5e-920f-d6dcfa7cdf92
 2026-12-11T14:34:41.95869Z,PRVA,sell,14,limit,bracket,30.17,,gtc,new,0,,,swing,66d6891a-0a1b-4a12-870e-16637f030f38,568297eb-73a6-486a-9db7-f0f1810fedae,79a841f1-2e58-467f-9d3d-1e7e95e3f8fb
-2026-12-11T14:35:32.058005Z,AVPT,sell,21,limit,bracket,20.25,,gtc,new,0,,,swing,cfaf37fe-2edd-4c8b-91d3-09b89acb5edc,de680234-dc6d-4ece-82c8-804e3ffd577e,f5e63707-5c74-43bc-838a-d857d386cf8d
+2026-12-11T14:35:32.058005Z,AVPT,sell,21,limit,bracket,20.25,,gtc,filled,21,20.53,2026-12-30T14:31:23.366583Z,swing,cfaf37fe-2edd-4c8b-91d3-09b89acb5edc,de680234-dc6d-4ece-82c8-804e3ffd577e,f5e63707-5c74-43bc-838a-d857d386cf8d
 2026-12-11T14:35:48.596076Z,ZBRA,sell,1,limit,bracket,328.67,,gtc,filled,1,329.17,2026-12-18T15:59:08.098683Z,swing,308fbec7-e550-43a0-a2ff-b60eeb68b1d8,70a5c3fc-e91b-44cb-ae41-cd92f77bb28f,a2ac1748-03b5-43bb-b7d4-1608688b037c
 2026-12-11T14:36:57.866664Z,PSN,sell,6,stop,bracket,,59.48,gtc,filled,6,59.07,2026-12-11T14:37:19.71677Z,swing,12b86023-7ac0-4a37-a463-1b1ff77c313e,802c00d2-ab06-488d-b9fd-9682c9c774c5,bd44bd01-1fa6-490d-b7c0-eb47295905fb
 2026-12-11T14:37:37.400779Z,WHD,sell,6,stop,bracket,,60.16,gtc,filled,6,58.05,2026-12-11T14:37:40.780743Z,swing,00ed931d-56ea-41a3-bd70-d3c603b2297a,d7c4d07d-0736-44db-bbad-75f3679363cb,b5c9caf6-5d4c-465c-aa31-6f90727193ca

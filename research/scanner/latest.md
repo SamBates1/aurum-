@@ -100,4 +100,4 @@ Close of 2026-12-31. Alpaca SIP daily prices, 3,128 instruments analysed. What t
 | 14 | DGRO | 82 | 93% | 85% | 70% |
 | 15 | IMCV | 82 | 91% | 90% | 65% |
 
-Run time 180s.
+Run time 175s.

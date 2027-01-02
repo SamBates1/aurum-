@@ -46,7 +46,7 @@ Close of 2026-12-31. Alpaca SIP daily prices, 3,128 instruments analysed. What t
 | 2. filter: volatility band | 2,138 | daily range 1% to 6% |
 | 3. analyse | 2,105 | 200+ days of history, signals computed |
 | 4. rank | 2,105 | equal weights (untested) |
-| 5. risk check | 72 | 228 dropped: earnings within 8 weeks |
+| 5. risk check | 71 | 229 dropped: earnings within 8 weeks |
 
 **Live test (owner decision D-045):** ranked by trend_strength alone. This signal did NOT pass its test (EXP-051a); it is being tried with paper money to learn, not because it is proven.
 
@@ -94,10 +94,10 @@ Close of 2026-12-31. Alpaca SIP daily prices, 3,128 instruments analysed. What t
 | 8 | DIVB | 84 | 98% | 96% | 59% |
 | 9 | IUS | 84 | 93% | 92% | 67% |
 | 10 | SDY | 83 | 94% | 89% | 67% |
-| 11 | TVAL | 83 | 88% | 92% | 68% |
-| 12 | FDV | 83 | 92% | 91% | 66% |
-| 13 | FTA | 82 | 89% | 91% | 68% |
-| 14 | DGRO | 82 | 93% | 85% | 70% |
-| 15 | IMCV | 82 | 91% | 90% | 65% |
+| 11 | FDV | 83 | 92% | 91% | 66% |
+| 12 | TVAL | 83 | 88% | 92% | 68% |
+| 13 | DGRO | 82 | 93% | 85% | 70% |
+| 14 | FTA | 82 | 89% | 91% | 68% |
+| 15 | UUP | 82 | 98% | 70% | 79% |
 
-Run time 175s.
+Run time 239s.

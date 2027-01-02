@@ -100,4 +100,4 @@ Close of 2026-12-31. Alpaca SIP daily prices, 3,128 instruments analysed. What t
 | 14 | FTA | 82 | 89% | 91% | 68% |
 | 15 | UUP | 82 | 98% | 70% | 79% |
 
-Run time 239s.
+Run time 202s.
